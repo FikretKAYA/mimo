@@ -1,0 +1,97 @@
+#KALEM
+kalem|Ne ile yazı yazarsın?|le stylo|J'ai un stylo.|the pen|I have a pen.|Bir kalemim var.
+elma|Kırmızı ya da yeşil çıtır meyve?|la pomme|Je mange une pomme.|the apple|I eat an apple.|Bir elma yiyorum.
+kale|Surları olan eski yapı?|le château|Le château est grand.|the castle|The castle is big.|Kale büyük.
+el|Beş parmağı olan organ?|la main|Donne-moi la main.|the hand|Give me your hand.|Elini ver.
+#KİTAP
+kitap|Sayfalarını okuduğun şey?|le livre|Je lis un livre.|the book|I read a book.|Kitap okuyorum.
+kap|İçine bir şey koyduğun eşya?|le récipient|Le récipient est vide.|the container|The container is empty.|Kap boş.
+at|Dörtnala koşan hayvan?|le cheval|Le cheval court.|the horse|The horse runs.|At koşuyor.
+ip|Çamaşır neye asılır?|la corde|La corde est longue.|the rope|The rope is long.|İp uzun.
+#DENİZ
+deniz|Tuzlu büyük su?|la mer|La mer est bleue.|the sea|The sea is blue.|Deniz mavi.
+diz|Bacağın bükülen yeri?|le genou|J'ai mal au genou.|the knee|My knee hurts.|Dizim ağrıyor.
+iz|Karda yürüyünce ne kalır?|la trace|Je vois une trace.|the track|I see a track.|Bir iz görüyorum.
+#MASAL
+masal|Çocuğa uyurken ne anlatılır?|le conte|Maman lit un conte.|the tale|Mum reads a tale.|Annem masal okuyor.
+masa|Yemeği neyin üstünde yersin?|la table|Le pain est sur la table.|the table|The bread is on the table.|Ekmek masada.
+sal|Suda yüzen kütük taşıt?|le radeau|Le radeau flotte.|the raft|The raft floats.|Sal yüzüyor.
+al|Kırmızının diğer adı?|le rouge|J'aime le rouge.|the red|I like red.|Al rengi severim.
+#SALATA
+salata|Yeşilliklerle yapılan yemek?|la salade|La salade est fraîche.|the salad|The salad is fresh.|Salata taze.
+tas|Çorba içilen yuvarlak kap?|le bol|Le bol est chaud.|the bowl|The bowl is hot.|Tas sıcak.
+ata|Büyük dedelerimize ne deriz?|l'ancêtre|C'est mon ancêtre.|the ancestor|He is my ancestor.|O benim atam.
+at|Üstüne binilen hayvan?|le cheval|J'aime le cheval.|the horse|I like the horse.|Atı severim.
+#ARABA
+araba|Dört tekerlekli taşıt?|la voiture|La voiture est rouge.|the car|The car is red.|Araba kırmızı.
+ara|İki şeyin arasındaki boşluk ya da mola?|la pause|On fait une pause.|the break|We take a break.|Ara veriyoruz.
+arı|Bal yapan böcek?|l'abeille|L'abeille fait du miel.|the bee|The bee makes honey.|Arı bal yapar.
+aba|Kalın yünlü eski giysi?|la cape|Il porte une cape.|the cloak|He wears a cloak.|Bir aba giyiyor.
+#KAPI
+kapı|Eve nereden girilir?|la porte|La porte est ouverte.|the door|The door is open.|Kapı açık.
+kap|Yemek konan eşya?|le plat|Le plat est plein.|the dish|The dish is full.|Kap dolu.
+pak|Temiz anlamına gelen kısa söz?|propre|La maison est propre.|clean|The house is clean.|Ev pak.
+ak|Beyazın diğer adı?|le blanc|La neige est blanche.|white|The snow is white.|Kar ak.
+#OKUL
+okul|Derslerin işlendiği yer?|l'école|Je vais à l'école.|the school|I go to school.|Okula gidiyorum.
+kol|Omuzdan ele uzanan yer?|le bras|J'ai mal au bras.|the arm|My arm hurts.|Kolum ağrıyor.
+ok|Yayla ne atılır?|la flèche|La flèche est rapide.|the arrow|The arrow is fast.|Ok hızlı.
+kul|Kölenin eski adı?|le serviteur|Il est serviteur.|the servant|He is a servant.|O bir kul.
+#SÜTUN
+sütun|Tavanı tutan dik direk?|la colonne|La colonne est haute.|the column|The column is tall.|Sütun yüksek.
+süt|İnekten gelen beyaz içecek?|le lait|Je bois du lait.|the milk|I drink milk.|Süt içiyorum.
+üst|Alt'ın tersi?|le dessus|Le chat est au-dessus.|the top side|The cat is on top.|Kedi üstte.
+un|Ekmek neyden yapılır?|la farine|Il faut de la farine.|the flour|We need flour.|Un lazım.
+#KASAP
+kasap|Et satan kişi?|le boucher|Le boucher coupe la viande.|the butcher|The butcher cuts meat.|Kasap et kesiyor.
+kasa|Paranın saklandığı yer?|la caisse|Payez à la caisse.|the cash desk|Pay at the cash desk.|Kasaya ödeyin.
+sap|Tavayı nereden tutarsın?|le manche|Tiens le manche.|the handle|Hold the handle.|Sapından tut.
+pas|Demirin üstünde oluşan turuncu tabaka?|la rouille|Il y a de la rouille.|the rust|There is rust.|Pas var.
+#TARAK
+tarak|Saçını neyle tararsın?|le peigne|Où est mon peigne ?|the comb|Where is my comb?|Tarağım nerede?
+kar|Kışın gökten yağan beyaz şey?|la neige|La neige tombe.|the snow|The snow is falling.|Kar yağıyor.
+kat|Binanın her bir düzeyi?|l'étage|J'habite au deuxième étage.|the floor|I live on the second floor.|İkinci katta oturuyorum.
+ara|Mola, duraklama?|la pause|C'est la pause.|the break|It is break time.|Ara zamanı.
+#BALIK
+balık|Suda yüzen, solungaçlı canlı?|le poisson|Je mange du poisson.|the fish|I eat fish.|Balık yiyorum.
+bal|Arıların yaptığı tatlı?|le miel|Le miel est doux.|the honey|The honey is sweet.|Bal tatlı.
+kıl|İnce tek saç teli?|le poil|Il y a un poil.|the hair|There is a hair.|Bir kıl var.
+#PASTA
+pasta|Doğum gününde mumlu tatlı?|le gâteau|Le gâteau est bon.|the cake|The cake is good.|Pasta güzel.
+tas|Su içilen metal kap?|le bol|Voici un bol.|the bowl|Here is a bowl.|İşte bir tas.
+pas|Oyunda topu arkadaşa atmak?|la passe|Belle passe !|the pass|Nice pass!|Güzel pas!
+sap|Yaprağın dala bağlandığı yer?|la tige|La tige est fine.|the stem|The stem is thin.|Sap ince.
+#ORMAN
+orman|Çok ağacın olduğu yer?|la forêt|La forêt est calme.|the forest|The forest is quiet.|Orman sessiz.
+nar|Taneli kırmızı meyve?|la grenade|La grenade est rouge.|the pomegranate|The pomegranate is red.|Nar kırmızı.
+mor|Kırmızı ile mavinin karışımı?|le violet|J'aime le violet.|purple|I like purple.|Mor severim.
+on|Dokuzdan sonraki sayı?|dix|J'ai dix euros.|ten|I have ten euros.|On avrom var.
+#SABAH
+sabah|Günün başladığı vakit?|le matin|Bonjour, c'est le matin.|the morning|Good morning.|Günaydın, sabah oldu.
+aba|Kalın eski kumaş giysi?|la cape|La cape est chaude.|the cloak|The cloak is warm.|Aba sıcak tutar.
+has|Katışıksız, öz?|pur|C'est de l'or pur.|pure|It is pure gold.|Has altın.
+baş|Vücudun en üst kısmı?|la tête|J'ai mal à la tête.|the head|My head hurts.|Başım ağrıyor.
+#LİMON
+limon|Sarı ve ekşi meyve?|le citron|Le citron est acide.|the lemon|The lemon is sour.|Limon ekşi.
+mil|Uzaklık ölçüsü, yaklaşık 1,6 km?|le mille|C'est à un mille.|the mile|It is one mile away.|Bir mil uzakta.
+il|Valinin yönettiği bölge?|la province|C'est ma province.|the province|This is my province.|Bu benim ilim.
+on|Beş artı beş?|dix|Il est dix heures.|ten|It is ten o'clock.|Saat on.
+#YAZAR
+yazar|Kitap yazan kişi?|l'écrivain|L'écrivain est connu.|the writer|The writer is famous.|Yazar ünlü.
+yaz|En sıcak mevsim?|l'été|En été, il fait chaud.|the summer|It is hot in summer.|Yazın hava sıcak.
+az|Çok'un tersi?|peu|J'ai peu de temps.|little|I have little time.|Vaktim az.
+ray|Trenin üstünde gittiği demir?|le rail|Le train est sur le rail.|the rail|The train is on the rail.|Tren rayda.
+#KALAY
+kalay|Kapları parlatan metal?|l'étain|C'est de l'étain.|the tin|It is tin.|Bu kalay.
+yak|Mumu ne yaparsın? (emir)|allume|Allume la bougie.|light|Light the candle.|Mumu yak.
+ay|Gece gökte parlayan şey?|la lune|La lune est belle.|the moon|The moon is beautiful.|Ay güzel.
+yaka|Gömleğin boyun kısmı?|le col|Le col est propre.|the collar|The collar is clean.|Yaka temiz.
+#ŞAPKA
+şapka|Başa takılan şey?|le chapeau|Il porte un chapeau.|the hat|He wears a hat.|Şapka takıyor.
+aş|Pişmiş yemeğin eski adı?|le repas|Le repas est prêt.|the meal|The meal is ready.|Aş hazır.
+kaş|Gözün üstündeki kıllar?|le sourcil|Il lève un sourcil.|the eyebrow|He raises an eyebrow.|Kaşını kaldırıyor.
+ak|Beyazın diğer adı?|le blanc|La neige est blanche.|white|The snow is white.|Kar ak.
+#KEMAN
+keman|Yayla çalınan küçük çalgı?|le violon|Elle joue du violon.|the violin|She plays the violin.|Keman çalıyor.
+nem|Havadaki su buharına ne denir?|l’humidité|Il y a de l’humidité.|the humidity|The humidity is high.|Havada nem var.
+ek|Sonradan eklenen parça?|le supplément|Il y a un supplément.|the extra|There is an extra.|Ek var.

@@ -1,0 +1,98 @@
+#KAVRAM
+kavram|Zihinde oluşan genel fikir?|le concept|C'est un concept nouveau.|the concept|It is a new concept.|Yeni bir kavram.
+kar|Ticarette elde edilen kazanç ya da kışın yağan?|la neige|La neige couvre la ville.|the snow|Snow covers the city.|Kar şehri kaplıyor.
+av|Ormanda hayvan peşine düşmek?|la chasse|La chasse est interdite.|hunting|Hunting is forbidden.|Av yasak.
+ark|Tarlaya su taşıyan küçük kanal?|la rigole|L'eau coule dans la rigole.|the ditch|Water flows in the ditch.|Su arkta akıyor.
+#ELEŞTİR
+eleştir|Kusurlarını söyle! (emir)|critique|Critique le texte, pas l'auteur.|criticise|Criticise the text, not the writer.|Yazarı değil metni eleştir.
+ele|Unu elekten geçir! (emir)|tamise|Tamise la farine.|sift|Sift the flour.|Unu ele.
+eş|Karı ya da koca?|le conjoint|Voici mon conjoint.|the spouse|This is my spouse.|Bu benim eşim.
+ter|Sıcakta deriden ne çıkar?|la sueur|La sueur coule.|sweat|Sweat is running.|Ter akıyor.
+#HOŞGÖRÜ
+hoşgörü|Farklı olanı anlayışla karşılamak?|la tolérance|La tolérance est nécessaire.|tolerance|Tolerance is necessary.|Hoşgörü gerekli.
+görü|Olacakları sezme gücü?|la clairvoyance|Il manque de clairvoyance.|insight|He lacks insight.|Görüden yoksun.
+hoş|Sevimli, güzel?|charmant|C'est charmant.|pleasant|It is pleasant.|Çok hoş.
+gör|Gözlerinle algıla! (emir)|vois|Vois par toi-même.|see|See for yourself.|Kendin gör.
+#İLKELER
+ilke|Vazgeçilmez temel kural?|le principe|C'est contre mes principes.|the principle|It is against my principles.|İlkelerime aykırı.
+kil|Çömlek yapılan toprak?|l'argile|Le potier pétrit l'argile.|clay|The potter works the clay.|Çömlekçi kili yoğuruyor.
+kel|Başında saç olmayan?|chauve|Il devient chauve.|bald|He is going bald.|Kel kalıyor.
+ilk|En başta gelen?|premier|C'est la première fois.|first|It is the first time.|İlk kez.
+#KANIT
+kanıt|Bir şeyin doğruluğunu gösteren delil?|la preuve|Nous avons une preuve.|the proof|We have proof.|Elimizde kanıt var.
+kan|Damarlarda dolaşan sıvı?|le sang|Il a perdu du sang.|blood|He lost blood.|Kan kaybetti.
+akın|Kalabalık hâlde hücum?|l'afflux|Il y a un afflux de touristes.|the influx|There is an influx of tourists.|Turist akını var.
+tan|Güneş doğmadan önceki aydınlık?|l'aube|Ils partent à l'aube.|dawn|They leave at dawn.|Tan vakti yola çıkıyorlar.
+#VARSAY
+varsay|Doğruymuş gibi kabul et! (emir)|suppose|Suppose que c'est vrai.|assume|Assume it is true.|Doğru olduğunu varsay.
+saray|Padişahın yaşadığı yapı?|le palais|Le palais est immense.|the palace|The palace is huge.|Saray çok büyük.
+var|Yok'un tersi?|il y a|Il y a une solution.|there is|There is a solution.|Bir çözüm var.
+yas|Ölen biri için tutulan üzüntü?|le deuil|La ville est en deuil.|mourning|The city is in mourning.|Şehir yasta.
+#YETENEK
+yetenek|Doğuştan gelen beceri?|le talent|Elle a du talent.|talent|She has talent.|Yetenekli, yeteneği var.
+yeter|Daha fazlasına gerek yok!|ça suffit|Ça suffit maintenant.|that's enough|That's enough now.|Yeter artık.
+etek|Belden aşağı giyilen kadın giysisi?|la jupe|La jupe est courte.|the skirt|The skirt is short.|Etek kısa.
+tek|Yalnızca bir tane?|seul|Un seul exemple.|single|A single example.|Tek bir örnek.
+#GİRİŞİM
+girişim|Yeni bir işe atılma?|l'initiative|C'est une belle initiative.|the initiative|It is a fine initiative.|Güzel bir girişim.
+giriş|Bir yere girilen yer?|l'entrée|L'entrée est à gauche.|the entrance|The entrance is on the left.|Giriş solda.
+şiir|Dizelerle yazılan sanat?|le poème|Il écrit un poème.|the poem|He writes a poem.|Şiir yazıyor.
+#SÜREKLİ
+sürekli|Hiç kesilmeden devam eden?|continu|Un bruit continu.|constant|A constant noise.|Sürekli bir gürültü.
+süre|Bir işin aldığı zaman?|la durée|Quelle est la durée ?|the duration|What is the duration?|Süresi ne kadar?
+sürü|Birlikte dolaşan hayvan topluluğu?|le troupeau|Le troupeau traverse la route.|the herd|The herd crosses the road.|Sürü yolu geçiyor.
+kül|Ateşten geriye kalan?|la cendre|Il ne reste que des cendres.|ash|Only ash is left.|Yalnızca kül kaldı.
+#ÖNYARGI
+önyargı|Tanımadan verilen peşin hüküm?|le préjugé|Il faut combattre les préjugés.|the prejudice|We must fight prejudice.|Önyargıyla savaşmalı.
+yargı|Mahkemelerin karar verme gücü?|la justice|La justice est indépendante.|the judiciary|The judiciary is independent.|Yargı bağımsız.
+yön|Gidilen taraf?|la direction|Dans quelle direction ?|the direction|Which direction?|Hangi yöne?
+arı|Bal yapan böcek?|l'abeille|Les abeilles disparaissent.|the bee|Bees are disappearing.|Arılar yok oluyor.
+#TUTUMLU
+tutumlu|Parasını dikkatli harcayan?|économe|Elle est très économe.|thrifty|She is very thrifty.|Çok tutumlu.
+tutum|Bir olay karşısında takınılan tavır?|l'attitude|Son attitude a changé.|the attitude|His attitude has changed.|Tutumu değişti.
+mum|Elektrik kesilince ne yakılır?|la bougie|Allume une bougie.|the candle|Light a candle.|Bir mum yak.
+tut|Elinle yakala! (emir)|tiens|Tiens bien.|hold|Hold tight.|Sıkı tut.
+#DAYANAK
+dayanak|Bir düşünceyi destekleyen temel?|le fondement|Cette thèse n'a aucun fondement.|the basis|This claim has no basis.|Bu iddianın dayanağı yok.
+dayan|Güçlüğe katlan! (emir)|tiens bon|Tiens bon !|hang on|Hang on!|Dayan!
+kaya|Çok büyük taş?|le rocher|Le rocher est glissant.|the rock|The rock is slippery.|Kaya kaygan.
+ada|Dört yanı su olan kara?|l'île|L'île est déserte.|the island|The island is deserted.|Ada ıssız.
+#ÖZVERİ
+özveri|Başkası için kendinden vermek?|l'abnégation|Son abnégation est admirable.|selflessness|Her selflessness is admirable.|Özverisi hayranlık uyandırıyor.
+veri|İşlenecek ham bilgi?|la donnée|Les données sont protégées.|the data|The data is protected.|Veriler korunuyor.
+zor|Kolay'ın tersi?|difficile|C'est difficile.|difficult|It is difficult.|Bu zor.
+öz|Asıl, temel kısım?|l'essence|L'essence du problème.|the essence|The essence of the problem.|Sorunun özü.
+#TARTIŞ
+tartış|Karşı görüşleri konuş! (emir)|débats|Débats calmement.|debate|Debate calmly.|Sakince tartış.
+şart|Olması gereken koşul?|la condition|J'accepte à une condition.|the condition|I accept on one condition.|Bir şartla kabul ederim.
+taş|Sert kaya parçası?|la pierre|Il lance une pierre.|the stone|He throws a stone.|Taş atıyor.
+atış|Silahla ya da topla yapılan vuruş?|le tir|Un beau tir.|the shot|A nice shot.|Güzel bir atış.
+#BAĞIMLI
+bağımlı|Bir şeyden kopamayan?|dépendant|Il est dépendant de son téléphone.|addicted|He is addicted to his phone.|Telefona bağımlı.
+bağım|Bir şeye bağlayan şey?|mon lien|C'est mon lien avec la ville.|my tie|It is my tie to the town.|Şehirle bağım bu.
+bal|Arıların yaptığı tatlı?|le miel|Le miel est pur.|honey|The honey is pure.|Bal saf.
+mal|Satılan eşya?|la marchandise|La marchandise arrive.|the goods|The goods are coming.|Mal geliyor.
+#HİZMET
+hizmet|Başkasının işine yarayan çalışma?|le service|Le service est excellent.|the service|The service is excellent.|Hizmet çok iyi.
+tez|Savunulan bilimsel görüş ya da yazı?|la thèse|Il soutient sa thèse.|the thesis|He defends his thesis.|Tezini savunuyor.
+iz|Geçen bir şeyin bıraktığı?|la trace|Il n'a laissé aucune trace.|the trace|He left no trace.|Hiç iz bırakmadı.
+et|Kasaptan ne alırsın?|la viande|Il ne mange pas de viande.|meat|He does not eat meat.|Et yemiyor.
+#BİRİKİM
+birikim|Zamanla toplanan para ya da bilgi?|l'épargne|Il vit de son épargne.|savings|He lives on his savings.|Birikimiyle geçiniyor.
+kibir|Kendini başkalarından üstün görme?|l'orgueil|Son orgueil le perd.|arrogance|His arrogance ruins him.|Kibri onu mahvediyor.
+kir|Sabunla ne temizlenir?|la saleté|La saleté s'accumule.|dirt|Dirt builds up.|Kir birikiyor.
+#KATKI
+katkı|Bir işe yapılan yardım ya da ek?|la contribution|Merci pour votre contribution.|the contribution|Thank you for your contribution.|Katkınız için teşekkürler.
+kat|Binanın her bir düzeyi?|l'étage|Au troisième étage.|the floor|On the third floor.|Üçüncü katta.
+tık|Fareyle yapılan basış?|le clic|Un clic suffit.|the click|One click is enough.|Bir tık yeter.
+atık|İşe yaramayıp atılan madde?|le déchet|Les déchets toxiques.|the waste|Toxic waste.|Zehirli atık.
+#ERİŞİM
+erişim|Bir şeye ulaşabilme?|l'accès|L'accès est gratuit.|the access|Access is free.|Erişim ücretsiz.
+eriş|Uzanıp ulaş! (emir)|atteins|Atteins le sommet.|reach|Reach the top.|Zirveye eriş.
+şiir|Dizelerle yazılan sanat?|le poème|Elle lit un poème.|the poem|She reads a poem.|Şiir okuyor.
+emir|Yapılması istenen buyruk?|l'ordre|C'est un ordre.|the order|That is an order.|Bu bir emir.
+#GELENEK
+gelenek|Kuşaktan kuşağa aktarılan alışkanlık?|la tradition|La tradition se perd.|the tradition|The tradition is dying out.|Gelenek kayboluyor.
+engel|İlerlemeyi durduran şey?|l'obstacle|Nous surmontons l'obstacle.|the obstacle|We overcome the obstacle.|Engeli aşıyoruz.
+elek|Un neyle elenir?|le tamis|Le tamis est fin.|the sieve|The sieve is fine.|Elek ince.
+gen|Kalıtımı taşıyan birim?|le gène|Ce gène est rare.|the gene|This gene is rare.|Bu gen nadir.

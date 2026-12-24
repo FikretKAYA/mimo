@@ -1,0 +1,13 @@
+{
+  "bolumler": [
+    {
+      "anaKelime": "masal",
+      "kelimeler": [
+        { "kelime": "masal", "ipucu": "Uyumadan önce çocuklara ne anlatılır?", "hedef": "le conte", "cumle": "Maman lit un conte.", "cumle_anadil": "Annem bir masal okuyor." },
+        { "kelime": "masa", "ipucu": "Yemeği neyin üstünde yersin?", "hedef": "la table", "cumle": "Le pain est sur la table.", "cumle_anadil": "Ekmek masanın üstünde." },
+        { "kelime": "sal", "ipucu": "Kütükleri bağlayıp suda yüzdürdüğün taşıt nedir?", "hedef": "le radeau", "cumle": "Le radeau flotte.", "cumle_anadil": "Sal yüzüyor." },
+        { "kelime": "al", "ipucu": "Kırmızının bir başka adı nedir?", "hedef": "le rouge", "cumle": "Le drapeau est rouge.", "cumle_anadil": "Bayrak al renkli." }
+      ]
+    }
+  ]
+}

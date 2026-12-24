@@ -1,0 +1,98 @@
+#CAREER
+career|The jobs you do over your working life?|kariyer|Kariyerim yeni başlıyor.|la carrière|Ma carrière commence.|My career is just starting.
+race|A competition to be the fastest?|yarış|Yarışı kazandım.|la course|J'ai gagné la course.|I won the race.
+care|Looking after someone?|bakım|Bakıma ihtiyacı var.|le soin|Il a besoin de soins.|He needs care.
+rare|Not happening often?|nadir|Bu çok nadir.|rare|C'est très rare.|This is very rare.
+#HEALTH
+health|The condition of your body?|sağlık|Sağlığım iyi.|la santé|Je suis en bonne santé.|My health is good.
+heat|High temperature?|sıcak|Sıcak dayanılmaz.|la chaleur|La chaleur est insupportable.|The heat is unbearable.
+tale|A story, often invented?|masal|Eski bir masal.|le conte|C'est un vieux conte.|It is an old tale.
+hat|What you wear on your head?|şapka|Şapkanı tak.|le chapeau|Mets ton chapeau.|Put on your hat.
+#SOCIETY
+society|All the people living together?|toplum|Toplum değişiyor.|la société|La société change.|Society is changing.
+city|A very large town?|şehir|Şehir kalabalık.|la ville|La ville est animée.|The city is busy.
+site|A place where something is built?|alan|İnşaat alanı kapalı.|le site|Le chantier est fermé.|The building site is closed.
+toe|One of five on your foot?|ayak parmağı|Ayak parmağım acıyor.|l'orteil|J'ai mal à l'orteil.|My toe hurts.
+#FUTURE
+future|The time that will come?|gelecek|Geleceği kimse bilmez.|l'avenir|Personne ne connaît l'avenir.|Nobody knows the future.
+true|Not false?|doğru|Bu doğru mu?|vrai|C'est vrai ?|Is that true?
+fur|The soft hair on a cat?|kürk|Kedinin tüyü yumuşak.|la fourrure|La fourrure du chat est douce.|The cat's fur is soft.
+rut|A deep track left by wheels?|tekerlek izi|Yolda derin izler var.|l'ornière|Il y a une ornière.|There is a rut in the road.
+#BUDGET
+budget|A plan for spending money?|bütçe|Bütçem sınırlı.|le budget|Mon budget est limité.|My budget is limited.
+debt|Money that you owe?|borç|Borcum yok.|la dette|Je n'ai pas de dettes.|I have no debt.
+bud|A flower before it opens?|tomurcuk|Tomurcuk açılıyor.|le bourgeon|Le bourgeon s'ouvre.|The bud is opening.
+get|To receive something?|almak|Mektup alacağım.|recevoir|Je vais recevoir une lettre.|I will get a letter.
+#SALARY
+salary|Money paid to you each month?|maaş|Maaş yeterli.|le salaire|Le salaire est correct.|The salary is fair.
+lay|To put something down carefully?|sermek|Sofrayı kuruyorum.|mettre|Je mets la table.|I lay the table.
+say|To speak words?|söylemek|Ne demek istiyorsun?|dire|Que veux-tu dire ?|What do you want to say?
+ray|A thin line of light?|ışın|Bir güneş ışını.|le rayon|Un rayon de soleil.|A ray of sun.
+#PROJECT
+project|A planned piece of work?|proje|Proje bitti.|le projet|Le projet est terminé.|The project is finished.
+poet|Someone who writes poems?|şair|O bir şair.|le poète|C'est un poète.|He is a poet.
+core|The centre of an apple?|öz, göbek|Elmanın göbeğini at.|le trognon|Jette le trognon.|Throw away the core.
+rope|A thick strong cord?|halat|Halat sağlam.|la corde|La corde est solide.|The rope is strong.
+#CLIMATE
+climate|The usual weather of a region?|iklim|İklim değişiyor.|le climat|Le climat change.|The climate is changing.
+claim|To say that something is true?|iddia etmek|Haklı olduğunu iddia ediyor.|prétendre|Il prétend avoir raison.|I claim to be right.
+mail|Letters that arrive by post?|posta|Posta geldi.|le courrier|Le courrier est arrivé.|The mail has arrived.
+time|What a clock measures?|zaman|Zamanım yok.|le temps|Je n'ai pas le temps.|I have no time.
+#NATURE
+nature|Plants, animals and landscapes?|doğa|Doğayı seviyorum.|la nature|J'aime la nature.|I love nature.
+tune|A melody?|ezgi|Bu ezgi güzel.|l'air|Cet air est joli.|That tune is nice.
+aunt|Your mother's sister?|teyze|Teyzem doktor.|la tante|Ma tante est médecin.|My aunt is a doctor.
+rent|What you pay for a flat?|kira|Kira arttı.|le loyer|Le loyer a augmenté.|The rent has gone up.
+#ENERGY
+energy|Power that runs machines?|enerji|Enerji tasarrufu yapıyoruz.|l'énergie|Nous économisons l'énergie.|We save energy.
+green|The colour of grass?|yeşil|Yeşil enerji.|vert|L'énergie verte.|Green energy.
+gene|It carries features from parents to children?|gen|Gen aileden geçer.|le gène|Le gène se transmet.|The gene is passed on.
+grey|The colour between black and white?|gri|Gökyüzü gri.|gris|Le ciel est gris.|The sky is grey.
+#ARTICLE
+article|A piece of writing in a newspaper?|makale|Makaleyi okudum.|l'article|J'ai lu l'article.|I read the article.
+trace|A small sign that something was there?|iz|Hiç iz yok.|la trace|Il n'y a aucune trace.|There is no trace.
+clear|Easy to understand?|açık|Her şey açık.|clair|Tout est clair.|Everything is clear.
+tail|What a dog wags?|kuyruk|Köpek kuyruk sallıyor.|la queue|Le chien remue la queue.|The dog wags its tail.
+#MANAGER
+manager|The person who runs a team?|müdür|Müdür toplantıda.|le directeur|Le directeur est en réunion.|The manager is in a meeting.
+range|A variety of products?|ürün yelpazesi|Geniş bir ürün yelpazesi.|la gamme|Une large gamme de produits.|A wide range of products.
+anger|A strong feeling of being annoyed?|öfke|Öfkeni kontrol et.|la colère|Contrôle ta colère.|Control your anger.
+game|Something you play for fun?|oyun|Oyun eğlenceli.|le jeu|Le jeu est amusant.|The game is fun.
+#JOURNEY
+journey|Travelling from one place to another?|yolculuk|Yolculuk uzun sürdü.|le trajet|Le trajet a été long.|The journey was long.
+joy|A feeling of great happiness?|sevinç|Sevinçten ağladı.|la joie|Il a pleuré de joie.|He cried with joy.
+your|Belonging to you?|senin|Senin çantan.|ton, votre|C'est ton sac.|This is your bag.
+urn|A large vase for ashes?|vazo|Eski bir vazo.|l'urne|Une urne ancienne.|An old urn.
+#LIBRARY
+library|Where can you borrow books?|kütüphane|Kütüphane kapalı.|la bibliothèque|La bibliothèque est fermée.|The library is closed.
+rail|The metal line a train runs on?|ray|Ray bozuk.|le rail|Le rail est abîmé.|The rail is damaged.
+liar|A person who does not tell the truth?|yalancı|O bir yalancı.|le menteur|C'est un menteur.|He is a liar.
+bar|A place that serves drinks?|bar|Barda buluşalım.|le bar|Retrouvons-nous au bar.|Let's meet at the bar.
+#SCIENCE
+science|Study of nature through experiments?|bilim|Bilimi seviyorum.|la science|J'aime la science.|I love science.
+since|From a time until now?|beri|Pazartesiden beri.|depuis|Depuis lundi.|Since Monday.
+nice|Pleasant and kind?|hoş|Hoş bir gün.|agréable|Une journée agréable.|A nice day.
+ice|Frozen water?|buz|Buz kaygan.|la glace|La glace glisse.|The ice is slippery.
+#PROBLEM
+problem|A difficulty that needs solving?|sorun|Sorun çözüldü.|le problème|Le problème est résolu.|The problem is solved.
+probe|To examine something closely?|araştırmak|Polis olayı araştırıyor.|enquêter|La police enquête.|The police probe the case.
+mole|A small animal that digs?|köstebek|Köstebek toprağı kazıyor.|la taupe|La taupe creuse.|The mole digs.
+lobe|The soft bottom part of the ear?|kulak memesi|Kulak memesi yumuşak.|le lobe|Le lobe de l'oreille est mou.|The ear lobe is soft.
+#REASON
+reason|Why something happens?|sebep|Sebebi ne?|la raison|Quelle est la raison ?|What is the reason?
+nose|What you smell with?|burun|Burnum akıyor.|le nez|J'ai le nez qui coule.|My nose is running.
+sore|Painful?|ağrılı|Boğazım ağrıyor.|douloureux|J'ai la gorge douloureuse.|My throat is sore.
+ear|What you hear with?|kulak|Kulağım çınlıyor.|l'oreille|Mes oreilles sifflent.|My ear is ringing.
+#SUCCESS
+success|Achieving what you wanted?|başarı|Başarı emek ister.|la réussite|La réussite demande du travail.|Success takes work.
+cue|A signal to start?|işaret|İşaretimi bekle.|le signal|Attends mon signal.|Wait for my cue.
+use|To employ something?|kullanmak|Bunu nasıl kullanırım?|utiliser|Comment utiliser ceci ?|How do I use this?
+#CULTURE
+culture|The arts and customs of a people?|kültür|Kültürünü tanımak istiyorum.|la culture|Je veux connaître sa culture.|I want to know their culture.
+cult|A small group with extreme beliefs?|tarikat|Bir tarikata katıldı.|la secte|Il a rejoint une secte.|He joined a cult.
+cure|A medicine that makes you well?|tedavi|Tedavi bulundu.|le remède|On a trouvé un remède.|A cure has been found.
+true|Not false?|doğru|Bu hikâye doğru.|vrai|Cette histoire est vraie.|This story is true.
+#MEMORY
+memory|Your ability to remember?|hafıza|Hafızam zayıf.|la mémoire|J'ai une mauvaise mémoire.|I have a poor memory.
+more|A bigger amount?|daha|Daha fazla zaman lazım.|plus|Il faut plus de temps.|We need more time.
+rye|A grain used for dark bread?|çavdar|Çavdar ekmeği.|le seigle|Du pain de seigle.|Rye bread.

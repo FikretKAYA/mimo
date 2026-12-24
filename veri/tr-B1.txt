@@ -1,0 +1,99 @@
+#SAĞLIK
+sağlık|Hasta olmama hâli?|la santé|La santé avant tout.|health|Health comes first.|Her şeyden önce sağlık.
+sağ|Solun tersi?|la droite|Tournez à droite.|the right|Turn right.|Sağa dönün.
+kıl|İnce tek saç teli?|le poil|Il y a un poil.|the hair|There is a hair.|Bir kıl var.
+sal|Kütüklerden yapılan su taşıtı?|le radeau|Le radeau flotte.|the raft|The raft floats.|Sal yüzüyor.
+#KARİYER
+kariyer|Meslek hayatında ilerlenen yol?|la carrière|Il a fait une belle carrière.|the career|He had a fine career.|Güzel bir kariyer yaptı.
+kira|Ev sahibine her ay ne ödenir?|le loyer|Le loyer augmente.|the rent|The rent is going up.|Kira artıyor.
+kare|Dört kenarı eşit şekil?|le carré|Dessine un carré.|the square|Draw a square.|Bir kare çiz.
+yer|Bir şeyin bulunduğu nokta?|l'endroit|C'est un bel endroit.|the place|It is a nice place.|Güzel bir yer.
+#TASARIM
+tasarım|Bir ürünün çizim ve biçim çalışması?|la conception|La conception est moderne.|the design|The design is modern.|Tasarım modern.
+tasa|Kaygı, üzüntü?|le souci|Il n'a aucun souci.|the worry|He has no worries.|Hiç tasası yok.
+asır|Yüz yıllık süre?|le siècle|C'était il y a un siècle.|the century|That was a century ago.|Bir asır önceydi.
+sarı|Limonun rengi?|jaune|La robe est jaune.|yellow|The dress is yellow.|Elbise sarı.
+#TOPLUM
+toplum|Birlikte yaşayan insanların bütünü?|la société|La société change.|society|Society is changing.|Toplum değişiyor.
+top|Futbolda neye vurulur?|le ballon|Passe-moi le ballon.|the ball|Pass me the ball.|Topu bana at.
+pul|Zarfa ne yapıştırılır?|le timbre|Il me faut un timbre.|the stamp|I need a stamp.|Bir pul lazım.
+mol|Kimyada madde miktarı birimi?|la mole|Une mole d'eau.|the mole|One mole of water.|Bir mol su.
+#MESLEK
+meslek|Hayatını kazandığın uzmanlık işi?|la profession|Quelle est votre profession ?|the profession|What is your profession?|Mesleğiniz nedir?
+ekle|İlave et! (emir)|ajoute|Ajoute un nom.|add|Add a name.|Bir ad ekle.
+elek|Un neyle elenir?|le tamis|Passe la farine au tamis.|the sieve|Put the flour through a sieve.|Unu elekten geçir.
+sek|Katkısız, susuz içki?|sec|Un verre sec.|neat|A neat drink.|Sek bir içki.
+#BAŞARI
+başarı|Bir işi istediğin gibi sonuçlandırmak?|la réussite|Sa réussite est méritée.|success|The success is deserved.|Başarısı hak edilmiş.
+aşı|Hastalıktan korunmak için ne yapılır?|le vaccin|Le vaccin est efficace.|the vaccine|The vaccine works.|Aşı etkili.
+baş|Vücudun en üst kısmı?|la tête|J'ai mal à la tête.|the head|I have a headache.|Başım ağrıyor.
+arı|Bal yapan böcek?|l'abeille|L'abeille pique.|the bee|The bee stings.|Arı sokar.
+#ÇÖZÜM
+çözüm|Bir sorunun cevabı, çıkış yolu?|la solution|Nous avons une solution.|the solution|We have a solution.|Bir çözümümüz var.
+çöz|Düğümü ne yaparsın? (emir)|défais|Défais le nœud.|untie|Untie the knot.|Düğümü çöz.
+öz|Bir şeyin asıl, temel kısmı?|l'essence|C'est l'essence du texte.|the essence|It is the essence of the text.|Metnin özü bu.
+#SORUN
+sorun|Çözülmesi gereken mesele?|le problème|J'ai un problème.|the problem|I have a problem.|Bir sorunum var.
+soru|Cevabı istenen cümle?|la question|J'ai une question.|the question|I have a question.|Bir sorum var.
+son|Bir şeyin bittiği yer?|la fin|C'est la fin du film.|the end|It is the end of the film.|Filmin sonu.
+nur|Manevi ışık, aydınlık?|la lumière|Une lumière douce.|the light|A gentle light.|Yumuşak bir nur.
+#SEÇİM
+seçim|Oy vererek karar verme?|l'élection|L'élection a lieu dimanche.|the election|The election is on Sunday.|Seçim pazar günü.
+seç|Birini tercih et! (emir)|choisis|Choisis une couleur.|choose|Choose a colour.|Bir renk seç.
+içme|İçmemeyi söyleyen emir?|ne bois pas|Ne bois pas cette eau.|don't drink|Don't drink that water.|O suyu içme.
+çim|Parkta yerdeki kısa yeşillik?|le gazon|Ne marchez pas sur le gazon.|the lawn|Keep off the grass.|Çime basmayın.
+#EKONOMİ
+ekonomi|Üretim, para ve ticaret düzeni?|l'économie|L'économie va mieux.|the economy|The economy is improving.|Ekonomi iyileşiyor.
+ekim|Yılın onuncu ayı?|octobre|Je pars en octobre.|October|I leave in October.|Ekimde gidiyorum.
+emin|Kuşkusu olmayan?|sûr|Je suis sûr.|sure|I am sure.|Eminim.
+kin|Uzun süren düşmanlık duygusu?|la rancune|Il garde rancune.|the grudge|He holds a grudge.|Kin tutuyor.
+#DENEYİM
+deneyim|Yaşayarak kazanılan bilgi?|l'expérience|Il a beaucoup d'expérience.|experience|He has a lot of experience.|Çok deneyimi var.
+deney|Laboratuvarda yapılan sınama?|l'expérience scientifique|L'expérience a réussi.|the experiment|The experiment worked.|Deney başarılı oldu.
+yemin|Tanıklıkta edilen ant?|le serment|Il prête serment.|the oath|He takes an oath.|Yemin ediyor.
+din|İnanç sistemi?|la religion|Il étudie les religions.|religion|He studies religions.|Dinleri inceliyor.
+#ÖZGÜR
+özgür|Kimseye bağlı olmayan, hür?|libre|Je me sens libre.|free|I feel free.|Kendimi özgür hissediyorum.
+örgü|Şişle yapılan el işi?|le tricot|Elle fait du tricot.|knitting|She does knitting.|Örgü örüyor.
+öz|Bir şeyin asıl kısmı?|l'essence|C'est l'essence même.|the essence|It is the very essence.|İşin özü bu.
+gür|Sık ve bol (saç için)?|épais|Il a des cheveux épais.|thick|He has thick hair.|Gür saçları var.
+#YATIRIM
+yatırım|Kazanç için para bağlama?|l'investissement|C'est un bon investissement.|the investment|It is a good investment.|İyi bir yatırım.
+yarım|Bütünün yarısı?|demi|Une demi-heure.|half|Half an hour.|Yarım saat.
+mart|Yılın üçüncü ayı?|mars|Il revient en mars.|March|He returns in March.|Martta dönüyor.
+tır|Uzun yük aracı?|le poids lourd|Le poids lourd est garé.|the lorry|The lorry is parked.|Tır park etmiş.
+#KAYNAK
+kaynak|Bir şeyin çıktığı yer?|la source|La source est fiable.|the source|The source is reliable.|Kaynak güvenilir.
+kaya|Çok büyük taş?|le rocher|Il monte sur le rocher.|the rock|He climbs the rock.|Kayaya tırmanıyor.
+ayak|Yürürken yere neyle basarsın?|le pied|Je vais à pied.|the foot|I go on foot.|Yaya, ayakla gidiyorum.
+kan|Damarlarda dolaşan sıvı?|le sang|Il donne son sang.|blood|He gives blood.|Kan veriyor.
+#İNSAN
+insan|Düşünen ve konuşan canlı?|l'être humain|Chaque être humain compte.|the human being|Every human being matters.|Her insan değerlidir.
+nisan|Yılın dördüncü ayı?|avril|En avril, il pleut.|April|It rains in April.|Nisanda yağmur yağar.
+san|Unvan ya da ün?|le titre|Il porte un titre.|the title|He holds a title.|Bir san taşıyor.
+an|Çok kısa zaman parçası?|l'instant|Un instant, s'il vous plaît.|the moment|One moment, please.|Bir an lütfen.
+#GÜVEN
+güven|Birine inanıp dayanma duygusu?|la confiance|J'ai confiance en toi.|trust|I trust you.|Sana güvenim var.
+gün|Yirmi dört saat?|le jour|Quel beau jour !|the day|What a lovely day!|Ne güzel gün!
+güve|Yünlü giysileri yiyen böcek?|la mite|Une mite a troué le pull.|the moth|A moth has eaten the jumper.|Güve kazağı delmiş.
+ev|İçinde yaşadığın yer?|la maison|Je rentre à la maison.|home|I am going home.|Eve dönüyorum.
+#ADALET
+adalet|Herkese hakkını verme ilkesi?|la justice|Il réclame justice.|justice|He demands justice.|Adalet istiyor.
+adet|Gelenek, alışılmış davranış?|la coutume|C'est une vieille coutume.|the custom|It is an old custom.|Eski bir âdet.
+alet|Bir işi yapmaya yarayan araç?|l'outil|Il me faut un outil.|the tool|I need a tool.|Bir alet lazım.
+ada|Dört yanı su olan kara?|l'île|Ils vivent sur une île.|the island|They live on an island.|Adada yaşıyorlar.
+#SEYAHAT
+seyahat|Uzak yerlere gidip gelme?|le voyage|Bon voyage !|the journey|Have a good journey.|İyi seyahatler.
+saat|Altmış dakika?|l'heure|J'arrive dans une heure.|the hour|I will be there in an hour.|Bir saate gelirim.
+hayat|Doğumdan ölüme süren şey?|la vie|La vie est courte.|life|Life is short.|Hayat kısa.
+hasat|Tarlada ürün toplama?|la récolte|La récolte est bonne.|the harvest|The harvest is good.|Hasat iyi.
+#SİYASET
+siyaset|Devlet yönetimi işleri, politika?|la politique|Il parle de politique.|politics|He talks about politics.|Siyasetten konuşuyor.
+yas|Ölen biri için tutulan üzüntü?|le deuil|La famille est en deuil.|mourning|The family is in mourning.|Aile yasta.
+site|Apartman topluluğu ya da internet sayfası?|le site|Visitez notre site.|the website|Visit our website.|Sitemizi ziyaret edin.
+ses|Kulağınla duyduğun?|la voix|Sa voix est douce.|the voice|Her voice is soft.|Sesi yumuşak.
+#DÜNYA
+dünya|Üzerinde yaşadığımız gezegen?|le monde|Le monde est grand.|the world|The world is big.|Dünya büyük.
+dün|Bugünden önceki gün?|hier|Je l'ai vu hier.|yesterday|I saw him yesterday.|Onu dün gördüm.
+ay|Yılın on iki parçasından biri?|le mois|Ce mois-ci, je voyage.|the month|I travel this month.|Bu ay seyahat ediyorum.
+yün|Koyundan elde edilen iplik?|la laine|Ce pull est en laine.|wool|This jumper is made of wool.|Bu kazak yün.

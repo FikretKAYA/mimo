@@ -1,0 +1,101 @@
+#SAYDAM
+saydam|Arkasını gösteren, ışığı geçiren?|transparent|Un verre transparent.|transparent|A transparent glass.|Saydam bir cam.
+adam|Yetişkin erkek?|l'homme|Cet homme est sage.|the man|That man is wise.|O adam bilge.
+ada|Dört yanı su olan kara?|l'île|Une île déserte.|the island|A desert island.|Issız bir ada.
+yas|Ölen biri için tutulan üzüntü?|le deuil|Ils portent le deuil.|mourning|They are in mourning.|Yas tutuyorlar.
+#ÇELİŞKİ
+çelişki|Birbirini tutmayan iki düşünce?|la contradiction|C'est une contradiction.|the contradiction|It is a contradiction.|Bu bir çelişki.
+çelik|Çok sert metal?|l'acier|Une porte en acier.|steel|A steel door.|Çelik bir kapı.
+ilke|Temel kural?|le principe|Un homme de principes.|the principle|A man of principle.|İlke sahibi biri.
+leş|Ölü hayvan gövdesi?|la charogne|Le vautour mange la charogne.|carrion|The vulture eats carrion.|Akbaba leş yer.
+#SAĞDUYU
+sağduyu|Doğru ve ölçülü düşünme yeteneği?|le bon sens|Fais preuve de bon sens.|common sense|Use your common sense.|Sağduyulu ol.
+duy|Kulağınla algıla! (emir)|entends|Entends-tu ?|hear|Do you hear?|Duyuyor musun?
+yağ|Yemeğe konan sıvı ya da katı besin?|l'huile|Un peu d'huile.|oil|A little oil.|Biraz yağ.
+say|Sayıları sırala! (emir)|compte|Compte jusqu'à dix.|count|Count to ten.|Ona kadar say.
+#TUTARLI
+tutarlı|Kendi içinde uyumlu, çelişmeyen?|cohérent|Un raisonnement cohérent.|consistent|A consistent argument.|Tutarlı bir düşünce.
+tutar|Toplam para miktarı?|le montant|Quel est le montant ?|the amount|What is the amount?|Tutar ne kadar?
+tur|Bir çevrede dolaşma?|le tour|Faisons un tour.|the tour|Let's take a tour.|Bir tur atalım.
+art|Arka, geri taraf?|l'arrière-plan|Il y a une arrière-pensée.|the back|There is something behind it.|Art niyet var.
+#ÖNGÖRÜ
+öngörü|Olacağı önceden sezme?|la prévoyance|Il manque de prévoyance.|foresight|He lacks foresight.|Öngörüsü zayıf.
+görü|Sezme, görme gücü?|la vision|Une vision claire.|vision|A clear vision.|Net bir görü.
+ön|Arka'nın tersi?|l'avant|Assieds-toi à l'avant.|the front|Sit in the front.|Öne otur.
+gör|Gözlerinle algıla! (emir)|vois|Vois-tu ?|see|Do you see?|Görüyor musun?
+#ÇIKARIM
+çıkarım|Verilerden sonuca varma?|la déduction|Une déduction logique.|the inference|A logical inference.|Mantıklı bir çıkarım.
+çıkar|Kişinin yararı, menfaati?|l'intérêt|Il défend ses intérêts.|the interest|He defends his interests.|Çıkarını koruyor.
+arı|Saf, katışıksız?|pur|Une langue pure.|pure|A pure language.|Arı bir dil.
+kır|Şehir dışındaki açık yer?|la campagne|On vit à la campagne.|the countryside|We live in the countryside.|Kırda yaşıyoruz.
+#ÖLÇÜLÜ
+ölçü|Bir büyüklüğü belirleme değeri?|la mesure|Il agit sans mesure.|the measure|He acts without measure.|Ölçüsüz davranıyor.
+ölü|Yaşamayan?|mort|Une langue morte.|dead|A dead language.|Ölü bir dil.
+çöl|Uçsuz bucaksız kumluk?|le désert|Le désert est vaste.|the desert|The desert is vast.|Çöl uçsuz bucaksız.
+öç|İntikam?|la vengeance|Il veut se venger.|revenge|He wants revenge.|Öç almak istiyor.
+#DİRENÇ
+direnç|Dayanma, karşı koyma gücü?|la résistance|La résistance est forte.|resistance|The resistance is strong.|Direnç güçlü.
+diren|Pes etme! (emir)|résiste|Résiste encore.|resist|Keep resisting.|Biraz daha diren.
+ince|Kalın'ın tersi?|fin|Une nuance fine.|fine|A fine distinction.|İnce bir ayrım.
+din|İnanç sistemi?|la religion|La liberté de religion.|religion|Freedom of religion.|Din özgürlüğü.
+#BİLİNÇ
+bilinç|Kişinin kendini ve çevresini fark etmesi?|la conscience|Il a perdu connaissance.|consciousness|He lost consciousness.|Bilincini kaybetti.
+il|Valinin yönettiği bölge?|la province|Il vient d'une autre province.|the province|He is from another province.|Başka bir ilden.
+in|Yabani hayvan yuvası?|la tanière|Le renard est dans sa tanière.|the den|The fox is in its den.|Tilki ininde.
+bin|On tane yüz?|mille|Mille fois merci.|a thousand|A thousand thanks.|Bin kere teşekkürler.
+#NİTELİK
+nitelik|Bir şeyin değerini belirleyen özellik?|la qualité|La qualité compte.|quality|Quality matters.|Nitelik önemli.
+nitel|Sayıyla değil özellikle ilgili?|qualitatif|Une étude qualitative.|qualitative|A qualitative study.|Nitel bir araştırma.
+etki|Bir şeyin yaptığı tesir?|l'influence|Son influence est grande.|influence|His influence is great.|Etkisi büyük.
+nine|Büyükanne?|la grand-mère|Ma grand-mère raconte.|grandma|Grandma tells stories.|Ninem anlatıyor.
+#SORUMLU
+sorumlu|Bir işin hesabını veren?|responsable|Qui est responsable ?|responsible|Who is responsible?|Kim sorumlu?
+sorum|Bir sorumun hâli: sormak istediğim?|ma question|Voici ma question.|my question|Here is my question.|Sorum şu.
+soru|Cevabı istenen cümle?|la question|La question reste ouverte.|the question|The question remains open.|Soru açık kalıyor.
+ulus|Aynı devlete bağlı halk?|la nation|La nation entière.|the nation|The whole nation.|Bütün ulus.
+#KASITLI
+kasıtlı|Bilerek yapılan?|délibéré|Une erreur délibérée.|deliberate|A deliberate mistake.|Kasıtlı bir hata.
+kasıt|Bilerek yapma niyeti?|l'intention délibérée|Il n'y a aucune intention délibérée.|intent|There was no intent.|Kasıt yoktu.
+kısa|Uzun'un tersi?|court|Un bref résumé.|short|A short summary.|Kısa bir özet.
+katı|Sert, esnemeyen?|rigide|Un règlement rigide.|rigid|A rigid rule.|Katı bir kural.
+#YÜZEY
+yüzey|Bir cismin dış yanı?|la surface|La surface est lisse.|the surface|The surface is smooth.|Yüzey düz.
+yüz|Başın ön kısmı?|le visage|Son visage est pâle.|the face|His face is pale.|Yüzü solgun.
+ye|Ağzına alıp yut! (emir)|mange|Mange un peu.|eat|Eat a little.|Biraz ye.
+#SAYGIN
+saygın|Saygı gören, itibarlı?|respecté|Un savant respecté.|respected|A respected scholar.|Saygın bir bilgin.
+saygı|Değer verip özen gösterme?|le respect|Le respect est essentiel.|respect|Respect is essential.|Saygı şart.
+yas|Ölen biri için tutulan üzüntü?|le deuil|Ils portent le deuil.|mourning|They are in mourning.|Yas tutuyorlar.
+say|Sayıları sırala! (emir)|compte|Compte jusqu'à dix.|count|Count to ten.|Ona kadar say.
+#ŞEFKAT
+şefkat|Sevgi dolu acıma ve koruma duygusu?|la tendresse|Elle le regarde avec tendresse.|tenderness|She looks at him with tenderness.|Ona şefkatle bakıyor.
+aşk|Çok güçlü sevgi?|l'amour|Un grand amour.|love|A great love.|Büyük bir aşk.
+kaş|Gözün üstündeki kıllar?|le sourcil|Il fronce les sourcils.|the eyebrow|He frowns.|Kaşlarını çatıyor.
+#YAPTIR
+yaptır|Başkasına iş gördür! (emir)|fais faire|Fais faire le travail.|have it done|Have the work done.|İşi yaptır.
+yapı|Bina, ya da bir şeyin kuruluşu?|la structure|La structure est solide.|the structure|The structure is solid.|Yapı sağlam.
+pay|Bölüşünce sana düşen?|la part|J'ai ma part de responsabilité.|the share|I have my share of blame.|Benim de payım var.
+yat|Uyumak için uzan! (emir)|couche-toi|Couche-toi tôt.|lie down|Go to bed early.|Erken yat.
+#KURAM
+kuram|Olayları açıklayan düşünce sistemi?|la théorie|La théorie est solide.|the theory|The theory is sound.|Kuram sağlam.
+kura|Çekilişle belirleme?|le tirage au sort|On procède au tirage au sort.|the draw|We draw lots.|Kura çekiyoruz.
+ark|Su taşıyan küçük kanal?|la rigole|L'eau coule dans la rigole.|the ditch|Water flows in the ditch.|Su arkta akıyor.
+#ANLAMLI
+anlamlı|Bir şey ifade eden?|significatif|Un geste significatif.|meaningful|A meaningful gesture.|Anlamlı bir davranış.
+anlam|Bir sözün anlattığı şey?|le sens|Quel est le sens ?|the meaning|What is the meaning?|Anlamı ne?
+alan|Geniş yer ya da uzmanlık konusu?|le domaine|C'est mon domaine.|the field|It is my field.|Bu benim alanım.
+ana|Temel, asıl?|principal|L'idée principale.|main|The main idea.|Ana fikir.
+#TARAFLI
+taraflı|Bir yanı tutan?|partial|Un jugement partial.|biased|A biased judgement.|Taraflı bir karar.
+taraf|İki karşıt yandan biri?|le camp|Choisis ton camp.|the side|Choose your side.|Tarafını seç.
+tarla|Ekin ekilen toprak?|le champ|Le champ est labouré.|the field|The field is ploughed.|Tarla sürülmüş.
+alt|Üstün tersi?|le bas|Le bas de la page.|the bottom|The bottom of the page.|Sayfanın altı.
+#UYUMLU
+uyumlu|Birbiriyle iyi uyuşan?|compatible|Deux systèmes compatibles.|compatible|Two compatible systems.|Uyumlu iki sistem.
+uyum|Ahenk, birbirine uyma?|l'harmonie|Ils vivent en harmonie.|harmony|They live in harmony.|Uyum içinde yaşıyorlar.
+ulu|Yüce, çok büyük?|majestueux|Un arbre majestueux.|majestic|A majestic tree.|Ulu bir ağaç.
+#ZARAFET
+zarafet|İncelik ve şıklık?|l'élégance|Son élégance est naturelle.|elegance|Her elegance is natural.|Zarafeti doğal.
+zaaf|Karşı koyamadığın zayıflık?|le faible|J'ai un faible pour le chocolat.|the weakness|I have a weakness for chocolate.|Çikolataya zaafım var.
+taraf|İki karşıt yandan biri?|le camp|Choisis ton camp.|the side|Choose your side.|Tarafını seç.
+arz|Piyasaya sunulan mal miktarı?|l'offre|L'offre dépasse la demande.|the supply|Supply exceeds demand.|Arz talebi aşıyor.

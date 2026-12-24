@@ -1,0 +1,100 @@
+#NUANCE
+nuance|A very small difference in meaning?|ince fark|İnce bir fark var.|la nuance|Il y a une nuance.|There is a nuance.
+cane|A stick that helps you walk?|baston|Bastonla yürüyor.|la canne|Il marche avec une canne.|He walks with a cane.
+clean|Free from dirt?|temiz|Temiz bir sicil.|vierge|Un casier vierge.|A clean record.
+cue|A signal to act?|işaret|İşareti bekledi.|le signal|Il attendait le signal.|He waited for his cue.
+#CANDID
+candid|Honest and direct?|açık sözlü|Açık sözlü bir yorum.|franc|Un avis franc.|A candid opinion.
+acid|A sour chemical substance?|asit|Güçlü bir asit.|l'acide|Un acide puissant.|A strong acid.
+aid|Help given to people in need?|yardım|İnsani yardım.|l'aide|L'aide humanitaire.|Humanitarian aid.
+can|To be able to?|yapabilmek|Yardım edebilirim.|pouvoir|Je peux aider.|I can help.
+#FRUGAL
+frugal|Careful with money and food?|tutumlu|Tutumlu bir yaşam.|frugal|Une vie frugale.|A frugal life.
+gulf|A wide gap, or a large bay?|uçurum|Arada uçurum var.|le fossé|Il y a un fossé entre eux.|There is a gulf between them.
+rug|A small carpet?|kilim|Eski bir kilim.|le tapis|Un vieux tapis.|An old rug.
+fur|The soft hair of an animal?|kürk|Sahte kürk.|la fourrure|De la fausse fourrure.|Fake fur.
+#VIABLE
+viable|Able to work successfully?|uygulanabilir|Uygulanabilir bir plan.|viable|Un projet viable.|A viable plan.
+alive|Living, not dead?|canlı|Hâlâ hayatta.|vivant|Il est encore vivant.|He is still alive.
+vile|Extremely unpleasant?|iğrenç|İğrenç bir koku.|infect|Une odeur infecte.|A vile smell.
+bail|Money paid to leave prison before trial?|kefalet|Kefaletle serbest.|la caution|Il est libéré sous caution.|He is out on bail.
+#AUSTERE
+austere|Plain, strict and without comfort?|sade, sert|Sade bir oda.|austère|Une pièce austère.|An austere room.
+astute|Quick to understand and use a situation?|kurnaz|Kurnaz bir yatırımcı.|avisé|Un investisseur avisé.|An astute investor.
+rue|To bitterly regret?|pişman olmak|O güne lanet ediyor.|regretter|Il regrette ce jour.|He will rue the day.
+sure|Having no doubt?|emin|Pek emin değilim.|sûr|Je ne suis pas sûr.|I am not sure.
+#PRUDENT
+prudent|Acting with care and good sense?|tedbirli|Tedbirli bir karar.|prudent|Une décision prudente.|A prudent decision.
+trend|A general direction of change?|eğilim|Yeni bir eğilim.|la tendance|Une nouvelle tendance.|A new trend.
+tune|To adjust an instrument?|akort etmek|Gitarı akort ediyor.|accorder|Il accorde sa guitare.|He tunes his guitar.
+rude|Not polite?|kaba|Kaba bir söz.|impoli|Une remarque impolie.|A rude remark.
+#TENUOUS
+tenuous|Very weak or slight?|zayıf, pamuk ipliğinde|Zayıf bir bağlantı.|ténu|Un lien ténu.|A tenuous link.
+tense|Nervous and not relaxed?|gergin|Gergin bir sessizlik.|tendu|Un silence tendu.|A tense silence.
+onset|The beginning of something bad?|başlangıç|Kışın başlangıcı.|le début|Le début de l'hiver.|The onset of winter.
+note|To notice or mention?|belirtmek|Şunu belirtmek gerek.|noter|Il faut noter ceci.|Please note this.
+#COHERE
+cohere|To hold together logically?|tutarlı olmak|Savlar birbiriyle tutarlı.|se tenir|Les arguments se tiennent.|The arguments cohere.
+hero|A very brave person?|kahraman|Halk kahramanı.|le héros|Un héros populaire.|A popular hero.
+echo|A sound that comes back?|yankı|Sesi yankılandı.|l'écho|On entend un écho.|There is an echo.
+core|The most important part?|öz|Meselenin özü.|le cœur|Le cœur du sujet.|The core of the matter.
+#ADHERE
+adhere|To stick firmly to a rule?|uymak, bağlı kalmak|Kurallara uyun.|adhérer|Il faut adhérer aux règles.|You must adhere to the rules.
+heed|To pay attention to advice?|kulak vermek|Uyarıya kulak ver.|tenir compte de|Tiens compte de l'avis.|Heed the warning.
+dare|To have the courage to do something?|cesaret etmek|Buna cesaret edemem.|oser|Je n'ose pas.|I dare not.
+herd|A large group of animals?|sürü|Bir sığır sürüsü.|le troupeau|Un troupeau de vaches.|A herd of cattle.
+#ELUSIVE
+elusive|Difficult to find or catch?|ele geçmez|Ele geçmez bir hedef.|insaisissable|Un but insaisissable.|An elusive goal.
+issue|An important subject of discussion?|mesele|Ciddi bir mesele.|la question|Une question sérieuse.|A serious issue.
+evil|Very bad and cruel?|kötü|Kötü bir plan.|maléfique|Un plan maléfique.|An evil plan.
+veil|Something that hides or covers?|örtü, perde|Sır perdesi.|le voile|Un voile de mystère.|A veil of secrecy.
+#ALLEGE
+allege|To state something without proof yet?|iddia etmek|Hata yaptığını iddia ediyorlar.|alléguer|Ils allèguent une faute.|They allege a mistake.
+gale|A very strong wind?|sert rüzgâr|Fırtına uyarısı.|le grand vent|Un avis de grand vent.|A gale warning.
+leg|One stage of a journey?|etap|Son etap.|l'étape|La dernière étape.|The final leg.
+all|Every one?|hepsi|Hepsi bu.|tout|C'est tout.|That is all.
+#REFUTE
+refute|To prove that a claim is wrong?|çürütmek|Savı çürüttü.|réfuter|Il a réfuté la thèse.|He refuted the claim.
+feet|The plural of "foot"?|ayaklar|Ayaklarım üşüyor.|les pieds|J'ai froid aux pieds.|My feet are cold.
+tree|A tall plant with a trunk?|ağaç|Soy ağacı.|l'arbre|Un arbre généalogique.|A family tree.
+true|Matching the facts?|doğru|Hayali gerçek oldu.|vrai|Son rêve est devenu vrai.|His dream came true.
+#PERSIST
+persist|To continue despite difficulty?|sebat etmek|Sorun sürüyor.|persister|Le problème persiste.|The problem persists.
+priest|A religious leader in a church?|rahip|Köy rahibi.|le prêtre|Le prêtre du village.|The village priest.
+strip|A long narrow piece?|şerit|Bir toprak şeridi.|la bande|Une bande de terre.|A strip of land.
+spite|A wish to hurt or annoy?|inat, garez|Sırf inadına yaptı.|la méchanceté|Il l'a fait par méchanceté.|He did it out of spite.
+#SINCERE
+sincere|Honest and really meant?|içten|İçten bir özür.|sincère|Des excuses sincères.|A sincere apology.
+siren|A loud warning sound?|siren|Siren çalıyor.|la sirène|La sirène retentit.|The siren is sounding.
+since|From that time, or because?|madem, çünkü|Madem buradasın.|puisque|Puisque tu es là.|Since you are here.
+rinse|To wash lightly with water?|durulamak|Bardağı durula.|rincer|Rince le verre.|Rinse the glass.
+#LAMENT
+lament|To express deep sadness?|yas tutmak, ağıt|Kaybına ağıt yakıyor.|se lamenter|Il se lamente sur sa perte.|He laments his loss.
+metal|Iron and gold are…?|metal|Değerli bir metal.|le métal|Un métal précieux.|A precious metal.
+mental|Relating to the mind?|zihinsel|Zihinsel sağlık.|mental|La santé mentale.|Mental health.
+meant|The past of "mean"?|kastettim|Onu kastetmedim.|voulu dire|Je n'ai pas voulu dire ça.|I never meant that.
+#REVOKE
+revoke|To officially cancel a right or licence?|iptal etmek|Ehliyetini iptal ettiler.|révoquer|Ils ont révoqué son permis.|They revoked his licence.
+over|Finished?|bitmiş|Toplantı bitti.|terminé|La réunion est terminée.|The meeting is over.
+rove|To wander from place to place?|dolaşmak|Sokaklarda dolaşıyor.|errer|Il erre dans les rues.|He roves the streets.
+ever|At any time?|hiç|Hiç gördün mü?|jamais|As-tu jamais vu ça ?|Have you ever seen it?
+#ASSERT
+assert|To state firmly that something is true?|ileri sürmek|Haklı olduğunu ileri sürüyor.|affirmer|Il affirme avoir raison.|He asserts that he is right.
+asset|Something valuable that you own?|varlık|Şirketin varlıkları.|l'actif|Les actifs de l'entreprise.|The company's assets.
+taste|The ability to judge what is good?|zevk|Zevki ince.|le goût|Il a du goût.|He has good taste.
+tears|Drops that fall from your eyes?|gözyaşı|Gözleri doldu.|les larmes|Elle était en larmes.|She was in tears.
+#EMPATHY
+empathy|The ability to share another person's feelings?|empati|Empati kuramıyor.|l'empathie|Il manque d'empathie.|He lacks empathy.
+path|A narrow track, or a way forward?|yol|Kariyer yolu.|la voie|La voie professionnelle.|A career path.
+heap|An untidy pile?|yığın|Bir yığın belge.|le tas|Un tas de papiers.|A heap of papers.
+team|A group that works together?|ekip|Ekip çalışması.|l'équipe|Le travail d'équipe.|Team work.
+#SCARCE
+scarce|Not enough to meet the need?|kıt|Kaynaklar kıt.|rare|Les ressources sont rares.|Resources are scarce.
+scare|To make someone afraid?|korkutmak|Beni korkutma.|effrayer|Tu ne m'effraies pas.|You do not scare me.
+scar|A mark left by a wound?|yara izi|Derin bir yara izi.|la cicatrice|Une cicatrice profonde.|A deep scar.
+race|A competition of speed?|yarış|Zamana karşı yarış.|la course|Une course contre la montre.|A race against time.
+#CANDOUR
+candour|The quality of being open and honest?|açık yüreklilik|Açık yürekliliği takdir edildi.|la franchise|On a apprécié sa franchise.|His candour was appreciated.
+around|On every side of, or about?|civarında|Yüz civarında.|environ|Environ cent personnes.|Around a hundred people.
+acorn|The nut of an oak tree?|meşe palamudu|Sincap palamut yiyor.|le gland|L'écureuil mange un gland.|The squirrel eats an acorn.
+round|One stage in a series of talks?|tur|Görüşmelerin ikinci turu.|la manche|La deuxième manche des discussions.|The second round of talks.

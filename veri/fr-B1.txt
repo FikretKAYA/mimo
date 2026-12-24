@@ -1,0 +1,98 @@
+#SOCIÉTÉ
+société|L'ensemble des gens qui vivent ensemble ?|toplum|Toplum değişiyor.|society|Society is changing.|La société change.
+cité|Ensemble d'immeubles ou ville ancienne ?|site|Sitede oturuyorum.|the estate|I live on an estate.|J'habite dans une cité.
+été|La saison la plus chaude ?|yaz|Yazın çalışıyorum.|summer|I work in summer.|Je travaille en été.
+soi|Chacun pour… ?|kendi|Herkes kendi için.|oneself|Everyone for oneself.|Chacun pour soi.
+#MÉTIER
+métier|Le travail que l'on sait faire ?|meslek|Mesleğiniz nedir?|the trade|What is your trade?|Quel est votre métier ?
+mer|Grande étendue d'eau salée ?|deniz|Deniz dalgalı.|the sea|The sea is rough.|La mer est agitée.
+rite|Une cérémonie que l'on répète ?|ayin|Bu eski bir ayin.|the rite|It is an old rite.|C'est un rite ancien.
+tir|L'action de tirer ?|atış|İsabetli atış.|the shot|A good shot.|Un tir précis.
+#PROJET
+projet|Ce que l'on prévoit de réaliser ?|proje|Bir projem var.|the project|I have a project.|J'ai un projet.
+port|Où arrivent les bateaux ?|liman|Liman kalabalık.|the harbour|The harbour is busy.|Le port est animé.
+trop|Plus qu'il ne faut ?|fazla|Bu çok fazla.|too much|It is too much.|C'est trop.
+pot|Récipient pour une plante ?|saksı|Saksı kırıldı.|the pot|The pot is broken.|Le pot est cassé.
+#AVENIR
+avenir|Le temps qui viendra ?|gelecek|Geleceği düşünüyorum.|the future|I think about the future.|Je pense à l'avenir.
+venir|Le contraire de partir ?|gelmek|Gelmek ister misin?|to come|Do you want to come?|Tu veux venir ?
+vrai|Le contraire de faux ?|doğru|Bu doğru.|true|This is true.|C'est vrai.
+vin|Boisson faite avec du raisin ?|şarap|Şarap güzel.|wine|The wine is good.|Le vin est bon.
+#SALAIRE
+salaire|L'argent gagné chaque mois ?|maaş|Maaşım düşük.|the salary|My salary is low.|Mon salaire est bas.
+salir|Rendre sale ?|kirletmek|Kirletmek istemiyorum.|to dirty|I do not want to dirty it.|Je ne veux pas salir.
+lire|Que fait-on avec un livre ?|okumak|Okumayı severim.|to read|I like reading.|J'aime lire.
+rase|Il se passe la lame sur la barbe : il se… ?|tıraş oluyor|Her sabah tıraş oluyor.|shaves|He shaves every morning.|Il se rase chaque matin.
+#RÉUNION
+réunion|Des collègues autour d'une table pour discuter ?|toplantı|Toplantı saat onda.|the meeting|The meeting is at ten.|La réunion est à dix heures.
+union|Le fait d'être unis ?|birlik|Birlik güç verir.|unity|Unity is strength.|L'union fait la force.
+noir|La couleur de la nuit ?|siyah|Siyah giyiniyor.|black|He dresses in black.|Il s'habille en noir.
+roi|Il porte une couronne ?|kral|Kral konuşuyor.|the king|The king is speaking.|Le roi parle.
+#DOSSIER
+dossier|Ensemble de documents sur une affaire ?|dosya|Dosya masada.|the file|The file is on the desk.|Le dossier est sur le bureau.
+dos|La partie arrière du corps ?|sırt|Sırtım ağrıyor.|the back|My back hurts.|J'ai mal au dos.
+rose|Fleur à épines ?|gül|Gül kırmızı.|the rose|The rose is red.|La rose est rouge.
+soie|Tissu fin fait par un ver ?|ipek|İpek yumuşak.|silk|Silk is soft.|La soie est douce.
+#PLANÈTE
+planète|La Terre en est une ?|gezegen|Gezegeni korumalıyız.|the planet|We must protect the planet.|Il faut protéger la planète.
+plan|Dessin ou projet organisé ?|plan|Planım hazır.|the plan|My plan is ready.|Mon plan est prêt.
+net|Le contraire de flou ?|net|Fotoğraf net.|sharp|The photo is sharp.|La photo est nette.
+pan|Un côté, une partie d'un mur ?|duvar yüzü|Duvarın bir yüzü yıkık.|the section|A section of the wall has fallen.|Un pan de mur est tombé.
+#DÉCHET
+déchet|Ce que l'on jette ?|atık|Atıkları ayırıyorum.|the waste|I sort the waste.|Je trie les déchets.
+thé|Boisson chaude faite avec des feuilles ?|çay|Çay sıcak.|tea|The tea is hot.|Le thé est chaud.
+dé|Petit cube pour jouer ?|zar|Zarı at.|the dice|Roll the dice.|Lance le dé.
+#ÉNERGIE
+énergie|La force qui fait marcher les machines ?|enerji|Enerji pahalı.|energy|Energy is expensive.|L'énergie est chère.
+neige|Elle tombe blanche en hiver ?|kar|Kar yağıyor.|snow|It is snowing.|La neige tombe.
+génie|Personne extrêmement douée ?|dâhi|O bir dâhi.|the genius|He is a genius.|C'est un génie.
+rien|Le contraire de tout ?|hiçbir şey|Hiçbir şey görmüyorum.|nothing|I see nothing.|Je ne vois rien.
+#RÉSEAU
+réseau|Ensemble de liaisons, comme Internet ?|ağ|Ağ bağlantısı yok.|the network|There is no network.|Il n'y a pas de réseau.
+ruse|Une astuce pour tromper ?|hile|Bu bir hile.|the trick|It is a trick.|C'est une ruse.
+eau|Que bois-tu quand tu as soif ?|su|Su temiz.|water|The water is clean.|L'eau est propre.
+sue|Il a très chaud : il… ?|terliyor|Güneşte terliyor.|sweats|He sweats in the sun.|Il sue au soleil.
+#CULTURE
+culture|Les arts et les savoirs d'un peuple ?|kültür|Onların kültürü zengin.|culture|Their culture is rich.|Leur culture est riche.
+culte|Honneur rendu à un dieu ?|tapınma|Güneşe tapınma.|the worship|Worship of the sun.|Le culte du soleil.
+truc|Mot familier pour une chose ?|şey|Bu şey ne?|the thing|What is that thing?|C'est quoi ce truc ?
+cru|Pas cuit ?|çiğ|Balık çiğ.|raw|The fish is raw.|Le poisson est cru.
+#BUDGET
+budget|La somme prévue pour les dépenses ?|bütçe|Bütçemiz küçük.|the budget|Our budget is small.|Notre budget est petit.
+but|Ce que l'on veut atteindre ?|amaç|Amacım bu.|the aim|That is my aim.|C'est mon but.
+bu|Participe passé de « boire » ?|içilmiş|Kahve içildi.|drunk|The coffee has been drunk.|Le café est bu.
+#PRODUIT
+produit|Ce qu'une entreprise fabrique et vend ?|ürün|Bu ürün yeni.|the product|This product is new.|Ce produit est nouveau.
+droit|Ce que la loi permet à chacun ?|hak|Bu benim hakkım.|the right|It is my right.|C'est mon droit.
+port|Où arrivent les bateaux ?|liman|Liman yakın.|the harbour|The harbour is near.|Le port est proche.
+dur|Le contraire de mou ?|sert|Ekmek sert.|hard|The bread is hard.|Le pain est dur.
+#CONSEIL
+conseil|Un avis pour aider quelqu'un ?|öğüt|Bana bir öğüt ver.|the advice|Give me some advice.|Donne-moi un conseil.
+ciel|Il est bleu au-dessus de nous ?|gökyüzü|Gökyüzü açık.|the sky|The sky is clear.|Le ciel est dégagé.
+soin|L'attention donnée à un malade ?|bakım|Bakım gerekiyor.|the care|Care is needed.|Il faut des soins.
+loin|Le contraire de près ?|uzak|Okul uzak.|far|The school is far.|L'école est loin.
+#LANGUE
+langue|Le français en est une ?|dil|Bir dil öğreniyorum.|the language|I am learning a language.|J'apprends une langue.
+ange|Il a des ailes au ciel ?|melek|O bir melek.|the angel|She is an angel.|C'est un ange.
+lune|Elle brille la nuit ?|ay|Ay parlak.|the moon|The moon is bright.|La lune est claire.
+nul|Très mauvais ?|berbat|Film berbattı.|useless|The film was rubbish.|Le film était nul.
+#LIBERTÉ
+liberté|Pouvoir agir sans être prisonnier ?|özgürlük|Özgürlük önemlidir.|freedom|Freedom matters.|La liberté est importante.
+libre|Qui n'est pas occupé ou enfermé ?|serbest|Bu yer boş mu?|free|Is this seat free?|Cette place est libre ?
+bile|Liquide amer du foie ?|safra|Safra acıdır.|bile|Bile is bitter.|La bile est amère.
+tri|L'action de séparer les déchets ?|ayrıştırma|Atıkları ayrıştırıyoruz.|sorting|We sort the waste.|Nous faisons le tri.
+#COURAGE
+courage|La force de faire face à la peur ?|cesaret|Cesaretin var mı?|courage|Do you have the courage?|As-tu du courage ?
+orage|Pluie avec tonnerre et éclairs ?|fırtına|Fırtına geliyor.|the storm|A storm is coming.|L'orage arrive.
+rouge|La couleur du sang ?|kırmızı|Yüzü kızardı.|red|He turned red.|Il est devenu rouge.
+cour|Espace fermé où jouent les élèves ?|avlu|Çocuklar avluda.|the yard|The children are in the yard.|Les enfants sont dans la cour.
+#EMPLOI
+emploi|Un poste de travail ?|iş|İş arıyorum.|the job|I am looking for a job.|Je cherche un emploi.
+pile|Elle fait marcher la télécommande ?|pil|Pil bitti.|the battery|The battery is flat.|La pile est vide.
+miel|Les abeilles le fabriquent ?|bal|Bal tatlı.|honey|Honey is sweet.|Le miel est doux.
+poil|Un cheveu sur le corps ?|kıl|Halıda kıl var.|the hair|There is a hair on the carpet.|Il y a un poil sur le tapis.
+#BONHEUR
+bonheur|Le fait d'être très heureux ?|mutluluk|Mutluluk paylaşılır.|happiness|Happiness is shared.|Le bonheur se partage.
+heure|Soixante minutes ?|saat|Bir saat bekledim.|the hour|I waited an hour.|J'ai attendu une heure.
+boue|De la terre mouillée ?|çamur|Ayakkabım çamurlu.|mud|There is mud on my shoes.|J'ai de la boue sur mes chaussures.
+bon|Le contraire de mauvais ?|iyi|Bu iyi.|good|This is good.|C'est bon.

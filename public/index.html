@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimo ile kelime avı</title>
+<meta name="claude:search" content="Harf çarkından kelime bularak bulmaca çözülen dil öğrenme oyunu. Türkçe ipucuyla kelime bulunur; Mimo adlı kuş Fransızca ya da İngilizce karşılığını, örnek cümleyi ve harfleri seslendirir, efekt sesleri çalar.">
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Tek dünya: Paris sokak tabelası mavisi emaye zemin, beyaz taşlar */
+:root{--sky:#14296b;--deep:#0d1b4a;--tile:#fdfbf4;--ink:#14204a;--sun:#ffcb3d;--rose:#ff5d6c;--leaf:#2fbf7f;--soft:#b9c6f2;
+--head:'Baloo 2',system-ui,sans-serif;--body:'Nunito',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at 50% 0,var(--sky),var(--deep) 75%) fixed,var(--deep);color:#fff;font:500 16px/1.45 var(--body);min-height:100vh}
+main{max-width:460px;margin:0 auto;padding:14px 16px 28px;display:flex;flex-direction:column;gap:12px;align-items:center}
+h1,h2{font-family:var(--head);line-height:1.1}
+h1{font-size:1.5rem}
+button,select{font:700 1rem var(--body);cursor:pointer}
+button:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.top{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+select{background:var(--tile);color:var(--ink);border:0;border-radius:10px;padding:6px 8px;max-width:100%}
+.meta{width:100%;display:flex;justify-content:space-between;color:var(--soft);font-size:.9rem}
+#grid{display:grid;gap:5px;justify-content:center;min-height:196px;align-content:center;--cell:44px}
+.cell{width:var(--cell);height:var(--cell);border-radius:9px;border:2px solid #ffffff55;background:#ffffff14;display:grid;place-items:center;font:800 calc(var(--cell) * .55) var(--head);color:transparent;cursor:pointer}
+.cell.act{border-color:var(--sun);background:#ffcb3d2e}
+.cell.open{background:var(--tile);border-color:var(--tile);color:var(--ink);animation:pop .35s}
+@keyframes pop{50%{transform:scale(1.18)}}
+#clue{width:100%;background:var(--tile);color:var(--ink);border-radius:14px;padding:12px 14px;text-align:center;font:600 1.12rem var(--head);min-height:74px;display:grid;place-items:center;text-wrap:balance}
+#typed{height:36px;font:800 1.7rem var(--head);letter-spacing:.12em;color:var(--sun)}
+#typed.bad{color:var(--rose);animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+#wheel{position:relative;width:236px;height:236px;border-radius:50%;background:#ffffff18;touch-action:none;user-select:none}
+#wheel svg{position:absolute;inset:0;pointer-events:none}
+.letter{position:absolute;width:62px;height:62px;border-radius:50%;border:0;background:var(--tile);color:var(--ink);font:800 1.7rem var(--head)}
+.letter.sel{background:var(--sun)}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.btn{background:#ffffff1f;color:#fff;border:0;border-radius:999px;padding:9px 16px}
+.btn.main{background:var(--sun);color:var(--ink)}
+.btn.nudge{animation:pop 1s infinite}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:30}
+#veil{position:fixed;inset:0;background:#08102ee0;z-index:20;display:none;overflow:auto;padding:16px}
+#card{max-width:420px;margin:auto;background:var(--tile);color:var(--ink);border-radius:20px;padding:18px;text-align:center;display:flex;flex-direction:column;gap:9px}
+#card .btn{background:#e6e9f7;color:var(--ink)}
+#card .btn.main{background:var(--sun)}
+.foreign{font:800 2rem var(--head);color:var(--sky)}
+.dots{display:flex;gap:8px;justify-content:center}
+.dots i{width:11px;height:11px;border-radius:50%;background:#d5d9ea}
+.dots i.on{background:var(--leaf)}
+#sent{font:600 1.25rem var(--head);min-height:2.6em}
+#sent span{opacity:.18;transition:opacity .2s}
+#sent span.on{opacity:1}
+#mimo{width:96px;align-self:center}
+#mimo .beak{transform-origin:60px 58px}
+.talk .beak{animation:talk .28s infinite}
+@keyframes talk{50%{transform:scaleY(.25)}}
+.bonus{background:#eef0fa;border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.bonus .btn{min-width:46px;min-height:46px;padding:7px 11px;font-size:1.2rem}
+#card .bonus .btn{background:#fff}
+#lettername{min-height:1.5em;color:#5a648a}
+#built{font:800 1.4rem var(--head);min-height:1.6em;letter-spacing:.08em}
+.note{font-size:.82rem;color:var(--soft);text-align:center}
+#card .note{color:#5a648a}
+#voice select{background:#e6e9f7;font-size:.82rem;max-width:80%}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<main>
+<div class="top"><h1>Mimo ile kelime avı</h1><div class="row"><select id="native"><option value="tr">Türkçe</option><option value="fr">Français</option><option value="en">English</option></select><span>→</span><select id="target"></select><select id="level" aria-label="CEFR"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></div></div>
+<div class="meta"><span id="lvl"></span><span id="time"></span></div>
+<div id="clue" aria-live="polite">Kelime paketi yükleniyor…</div>
+<div id="grid"></div>
+<div id="typed" aria-live="polite"></div>
+<div id="wheel"></div>
+<div class="row">
+<button class="btn" id="shuffle">Karıştır</button>
+<button class="btn" id="hint">Harf aç</button>
+<button class="btn main" id="send">Gönder</button>
+<button class="btn" id="mute"></button>
+</div>
+<p class="note" id="help"></p>
+<p class="note" id="draft"></p>
+</main>
+<div id="veil" role="dialog" aria-modal="true"><div id="card"></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const LANG={tr:{tr:"Türkçe",fr:"Fransızca",en:"İngilizce"},fr:{tr:"Turc",fr:"Français",en:"Anglais"},en:{tr:"Turkish",fr:"French",en:"English"}};
+const UI={
+ tr:{title:"Mimo ile kelime avı",shuffle:"Karıştır",hint:"Harf aç",send:"Gönder",fxOn:"Efektler açık",fxOff:"Efektler kapalı",help:"Harfleri parmağınla birleştir ya da tek tek dokunup Gönder'e bas.",draft:"Bu bölümler henüz bir öğretmen tarafından denetlenmedi.",
+  level:(a,b,c,d)=>`Bölüm ${a}/${b} · ${c}/${d} kelime`,sec:"sn",won:"Tebrikler, buldunuz!",means:(w,l)=>`<b>${w}</b> kelimesinin ${l} karşılığı:`,again:"Tekrar dinle",slow:"Yavaş dinle",voice:"Ses",novoice:l=>`Bu cihazda ${l} bir ses yok, bu yüzden okumuyorum. Microsoft Edge ile açmayı deneyin.`,
+  took:n=>`${n} saniyede buldun.`,next:"Devam et",nextLevel:"Sonraki bölüm",restart:"Baştan oyna",bonus:"Bonus: aynı kelimeyi şimdi öğrendiğin dilde kur.",fast:"Hızlısın! ",letter:(c,n)=>`${c} harfi: “${n}”`,fail:"Bölümler açılamadı. Sayfayı yenileyin."},
+ fr:{title:"La chasse aux mots de Mimo",shuffle:"Mélanger",hint:"Une lettre",send:"Valider",fxOn:"Sons activés",fxOff:"Sons coupés",help:"Reliez les lettres avec le doigt, ou touchez-les puis Valider.",draft:"Ces niveaux n'ont pas encore été vérifiés par un professeur.",
+  level:(a,b,c,d)=>`Niveau ${a}/${b} · ${c}/${d} mots`,sec:"s",won:"Bravo, vous avez trouvé !",means:(w,l)=>`<b>${w}</b> en ${l.toLowerCase()} :`,again:"Réécouter",slow:"Lentement",voice:"Voix",novoice:l=>`Aucune voix (${l}) sur cet appareil. Essayez avec Microsoft Edge.`,
+  took:n=>`Trouvé en ${n} secondes.`,next:"Continuer",nextLevel:"Niveau suivant",restart:"Recommencer",bonus:"Bonus : écrivez le même mot dans la langue que vous apprenez.",fast:"Rapide ! ",letter:(c,n)=>`Lettre ${c} : « ${n} »`,fail:"Impossible de charger les niveaux. Rechargez la page."},
+ en:{title:"Mimo's word hunt",shuffle:"Shuffle",hint:"Reveal a letter",send:"Check",fxOn:"Sounds on",fxOff:"Sounds off",help:"Swipe across the letters, or tap them one by one and press Check.",draft:"These levels have not been checked by a teacher yet.",
+  level:(a,b,c,d)=>`Level ${a}/${b} · ${c}/${d} words`,sec:"s",won:"Well done, you found it!",means:(w,l)=>`<b>${w}</b> in ${l}:`,again:"Listen again",slow:"Listen slowly",voice:"Voice",novoice:l=>`This device has no ${l} voice. Try Microsoft Edge.`,
+  took:n=>`Found in ${n} seconds.`,next:"Continue",nextLevel:"Next level",restart:"Play again",bonus:"Bonus: now spell the same word in the language you are learning.",fast:"Fast! ",letter:(c,n)=>`Letter ${c}: “${n}”`,fail:"Could not load the levels. Please reload."}
+};
+let T=UI.tr,native="tr";
+const VOICES={fr:"fr-FR",en:"en-GB",de:"de-DE",es:"es-ES",it:"it-IT",tr:"tr-TR"};
+let P,S,active=0,typed=[],start=Date.now(),dragging=false,moved=false,order=[],timers=[],run=0;
+const L=()=>P.bolumler[S.level];
+const save=()=>{try{localStorage.setItem("mimo-"+P.id,JSON.stringify(S));localStorage.setItem("mimo-secim",JSON.stringify([P.anadil,P.dil,P.seviye]))}catch(e){}};
+const read=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const cellsOf=w=>[...w.kelime].map((ch,i)=>({ch,k:(w.satir+(w.yon==="v"?i:0))+"_"+(w.sutun+(w.yon==="h"?i:0))}));
+function openKeys(){const o={};L().kelimeler.forEach(w=>{if(S.found.includes(w.kelime))cellsOf(w).forEach(c=>o[c.k]=1)});S.hints.forEach(k=>o[k]=1);return o}
+const firstOpen=()=>Math.max(0,L().kelimeler.findIndex(w=>!S.found.includes(w.kelime)));
+function draw(){
+ const o=openKeys(),map={};let R=0,C=0;
+ L().kelimeler.forEach((w,wi)=>cellsOf(w).forEach(c=>{const[r,col]=c.k.split("_").map(Number);R=Math.max(R,r);C=Math.max(C,col);(map[c.k]=map[c.k]||{ch:c.ch,ws:[]}).ws.push(wi)}));
+ const g=$("grid"),size=Math.min(44,Math.floor((Math.min(innerWidth,460)-32-C*5)/(C+1)));
+ g.innerHTML="";g.style.setProperty("--cell",size+"px");g.style.gridTemplateColumns=`repeat(${C+1},${size}px)`;
+ for(let r=0;r<=R;r++)for(let c=0;c<=C;c++){
+  const m=map[r+"_"+c],d=document.createElement(m?"div":"span");
+  if(m){d.className="cell"+(o[r+"_"+c]?" open":"")+(m.ws.includes(active)?" act":"");d.textContent=m.ch;
+   d.onclick=()=>{const n=m.ws.find(i=>!S.found.includes(L().kelimeler[i].kelime)&&i!==active);if(n!==undefined){active=n;start=Date.now();draw()}}}
+  g.appendChild(d)}
+ $("clue").textContent=L().kelimeler[active].ipucu;
+ $("lvl").textContent=T.level(S.level+1,P.bolumler.length,S.found.length,L().kelimeler.length);
+}
+function wheel(){
+ const w=$("wheel");w.innerHTML='<svg width="236" height="236"><polyline fill="none" stroke="#ffcb3d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ order.forEach((ch,i)=>{const a=i/order.length*2*Math.PI-Math.PI/2,b=document.createElement("button");b.className="letter";b.textContent=ch;b.dataset.i=i;
+  b.style.left=118+82*Math.cos(a)-31+"px";b.style.top=118+82*Math.sin(a)-31+"px";w.appendChild(b)});
+ typed=[];show();
+}
+function show(){
+ $("typed").className="";$("typed").textContent=typed.map(i=>order[i]).join("");
+ document.querySelectorAll(".letter").forEach(b=>b.classList.toggle("sel",typed.includes(+b.dataset.i)));
+ const p=typed.map(i=>{const b=document.querySelector(`.letter[data-i="${i}"]`);return(parseFloat(b.style.left)+31)+","+(parseFloat(b.style.top)+31)});
+ document.querySelector("#wheel polyline")?.setAttribute("points",p.join(" "));
+}
+const at=e=>document.elementFromPoint(e.clientX,e.clientY)?.closest(".letter");
+$("wheel").addEventListener("pointerdown",e=>{const b=at(e);if(!b)return;e.preventDefault();dragging=true;moved=false;const i=+b.dataset.i;if(!typed.includes(i)){typed.push(i);unlock();sfx.pick(typed.length-1)}show()});
+addEventListener("pointermove",e=>{if(!dragging)return;const b=at(e);if(!b)return;const i=+b.dataset.i;
+ if(!typed.includes(i)){typed.push(i);moved=true;sfx.pick(typed.length-1);show()}else if(typed[typed.length-2]===i){typed.pop();sfx.back();show()}});
+addEventListener("pointerup",()=>{if(dragging&&moved)submit();dragging=false});
+addEventListener("keydown",e=>{
+ if(!P||$("veil").style.display==="block"||e.ctrlKey||e.metaKey||e.target.tagName==="SELECT")return;
+ if(e.key==="Enter"){e.preventDefault();submit()}else if(e.key==="Backspace"){if(typed.length){typed.pop();sfx.back();show()}}
+ else if(e.key.length===1){const c=e.key.toLocaleUpperCase(P.anadil),i=order.findIndex((x,j)=>x===c&&!typed.includes(j));if(i>=0){typed.push(i);sfx.pick(typed.length-1);show()}}});
+$("wheel").addEventListener("click",e=>{if(e.detail===0){const b=e.target.closest(".letter");if(b&&!typed.includes(+b.dataset.i)){typed.push(+b.dataset.i);sfx.pick(typed.length-1);show()}}});
+function submit(){
+ const s=typed.map(i=>order[i]).join("");if(!s||!P)return;
+ const wi=L().kelimeler.findIndex(w=>w.kelime===s);
+ if(wi<0||S.found.includes(s)){$("typed").className="bad";sfx.wrong();typed=[];setTimeout(show,500);return}
+ const secs=Math.round((Date.now()-start)/1000);
+ S.found.push(s);active=wi;save();draw();typed=[];show();sfx.win();confetti();celebrate(L().kelimeler[wi],secs);
+}
+/* Efekt sesleri tarayıcıda üretilir; ses dosyası yoktur. */
+let AC,muted=read("mimo-sessiz")==="1";
+function unlock(){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;AC=AC||new C();if(AC.state==="suspended")AC.resume()}
+["pointerdown","pointerup","keydown"].forEach(t=>addEventListener(t,unlock,true));
+function tone(freq,dur=.14,delay=0,type="triangle",vol=.16){
+ if(muted||!AC)return;const t=AC.currentTime+delay,o=AC.createOscillator(),g=AC.createGain();
+ o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.001,t+dur);
+ o.connect(g).connect(AC.destination);o.start(t);o.stop(t+dur);
+}
+const SCALE=[523,587,659,784,880,988,1047,1175,1319,1568];
+const sfx={
+ pick:n=>tone(SCALE[Math.min(n,SCALE.length-1)]),
+ back:()=>tone(392,.1),
+ wrong:()=>{tone(196,.18,0,"square",.08);tone(147,.26,.12,"square",.08)},
+ win:()=>[523,659,784,1047].forEach((f,i)=>tone(f,.28,i*.09)),
+ shuffle:()=>[700,520,880,620].forEach((f,i)=>tone(f,.07,i*.05)),
+ hint:()=>{tone(1319,.3,0,"sine");tone(1760,.35,.1,"sine")}
+};
+/* Fransızca harf adları; aksanlı harfte aksan da söylenir. */
+const FR_LETTERS={a:"a",b:"bé",c:"cé",d:"dé",e:"e",f:"effe",g:"gé",h:"ache",i:"i",j:"ji",k:"ka",l:"elle",m:"emme",n:"enne",o:"o",p:"pé",q:"ku",r:"erre",s:"esse",t:"té",u:"u",v:"vé",w:"double vé",x:"iks",y:"i grec",z:"zède"};
+const FR_MARKS={"\u0301":"accent aigu","\u0300":"accent grave","\u0302":"accent circonflexe","\u0308":"tréma","\u0327":"cédille"};
+function letterName(ch){
+ if(P.dil!=="fr")return ch.toLocaleUpperCase(P.dil);
+ const[base,...marks]=ch.toLocaleLowerCase("fr").normalize("NFD");
+ return[FR_LETTERS[base]||base,...marks.map(m=>FR_MARKS[m]||"")].join(" ").trim();
+}
+const TTS=window.speechSynthesis;
+/* Ses listesi tarayıcıda geç yüklenir; beklemeden konuşulursa yabancı bir ses okur. */
+const voicesReady=new Promise(res=>{if(!TTS||TTS.getVoices().length)return res();TTS.addEventListener("voiceschanged",()=>res(),{once:true});setTimeout(res,1500)});
+/* Yalnızca hedef dilin kendi sesleri; doğal / çevrimiçi sesler öne alınır. */
+function voicesFor(dil){
+ const tag=v=>v.lang.replace("_","-").toLowerCase(),main=(VOICES[dil]||dil).toLowerCase();
+ const score=v=>(/natural|neural/i.test(v.name)?4:/google|online|premium|enhanced/i.test(v.name)?2:0)+(tag(v)===main?1:0);
+ return(TTS?.getVoices()||[]).filter(v=>tag(v).split("-")[0]===dil).sort((a,b)=>score(b)-score(a));
+}
+async function say(text,rate){
+ await voicesReady;
+ const list=voicesFor(P.dil),v=list.find(v=>v.name===read("mimo-ses-"+P.dil))||list[0];
+ voiceNote(list,v);
+ return new Promise(res=>{
+  if(!v)return setTimeout(res,900);
+  const u=new SpeechSynthesisUtterance(text);u.voice=v;u.lang=v.lang;u.rate=rate;
+  let done=false;const end=()=>{if(!done){done=true;res()}};u.onend=u.onerror=end;setTimeout(end,1500+text.length*160/rate);TTS.speak(u)})}
+/* Kartta: kullanılan sesi seçtirir; o dilde ses yoksa nasıl kurulacağını söyler. */
+function voiceNote(list,current){
+ const box=$("voice");if(!box||box.dataset.done)return;box.dataset.done=1;
+ if(!current){box.textContent=T.novoice(LANG[native][P.dil]);return}
+ const sel=document.createElement("select");sel.setAttribute("aria-label",T.voice);sel.id="voicesel";
+ list.forEach(v=>sel.add(new Option(v.name,v.name,false,v===current)));
+ sel.onchange=()=>{try{localStorage.setItem("mimo-ses-"+P.dil,sel.value)}catch(e){}$("again").click()};
+ box.append(T.voice+": ",sel);
+}
+async function lesson(word,sentence,rate){
+ const me=++run;TTS?.cancel();const m=$("mimo"),dots=[...document.querySelectorAll(".dots i")],spans=[...document.querySelectorAll("#sent span")];
+ dots.forEach(d=>d.className="");spans.forEach(s=>s.className="");$("trs").style.visibility="hidden";
+ m.classList.add("talk");
+ await new Promise(r=>setTimeout(r,450));
+ for(let k=0;k<3;k++){if(me!==run)return;dots[k].className="on";await say(word,rate)}
+ if(me!==run)return;
+ spans.forEach((s,i)=>timers.push(setTimeout(()=>{if(me===run)s.className="on"},i*360/rate)));
+ await say(sentence,rate);if(me!==run)return;
+ spans.forEach(s=>s.className="on");m.classList.remove("talk");$("trs").style.visibility="visible";
+}
+const BIRD=`<svg id="mimo" viewBox="0 0 120 110" aria-label="Mimo"><ellipse cx="60" cy="62" rx="42" ry="40" fill="#3f6df0"/><ellipse cx="60" cy="76" rx="26" ry="24" fill="#cfdcff"/><path d="M28 28q32-30 66-4-30-6-66 4z" fill="#ff5d6c"/><circle cx="74" cy="17" r="4" fill="#ff5d6c"/><circle cx="45" cy="46" r="10" fill="#fff"/><circle cx="75" cy="46" r="10" fill="#fff"/><circle cx="47" cy="47" r="5" fill="#14204a"/><circle cx="73" cy="47" r="5" fill="#14204a"/><path class="beak" d="M49 58h22L60 74z" fill="#ffcb3d"/><path d="M45 100v8M75 100v8" stroke="#ffcb3d" stroke-width="5" stroke-linecap="round"/></svg>`;
+function stopLesson(){
+ run++;timers.forEach(clearTimeout);TTS?.cancel();$("mimo")?.classList.remove("talk");
+ document.querySelectorAll("#sent span").forEach(s=>s.className="on");if($("trs"))$("trs").style.visibility="visible";
+}
+function celebrate(word,secs){
+ const [hedef,cumle]=word.ceviri[P.dil],w={...word,hedef,cumle};
+ const last=S.found.length===L().kelimeler.length,end=last&&S.level===P.bolumler.length-1;
+ $("card").innerHTML=`${BIRD}<h2>${T.won}</h2><p>${T.means(esc(w.kelime),LANG[native][P.dil])}</p>
+ <div class="foreign" lang="${esc(P.dil)}">${esc(w.hedef)}</div><div class="dots"><i></i><i></i><i></i></div>
+ <p id="sent" lang="${esc(P.dil)}">${w.cumle.split(" ").map(x=>`<span>${esc(x)}</span>`).join(" ")}</p><p id="trs">${esc(w.cumle_anadil)}</p>
+ <div class="row"><button class="btn" id="again">${T.again}</button><button class="btn" id="slow">${T.slow}</button></div>
+ <p class="note" id="voice"></p>
+ <div id="extra"></div>
+ <p class="note">${T.took(secs)}</p>
+ <button class="btn main" id="next">${end?T.restart:last?T.nextLevel:T.next}</button>`;
+ $("veil").style.display="block";$("veil").scrollTop=0;
+ $("again").onclick=()=>lesson(w.hedef,w.cumle,.9);$("slow").onclick=()=>lesson(w.hedef,w.cumle,.6);
+ $("next").onclick=next;lesson(w.hedef,w.cumle,.9);
+ bonus(w.hedef,secs<=20);
+}
+function bonus(word,fast){
+ const target=word.replace(/^(le |la |les |l'|l’|un |une |the |a |an |der |die |das |el |il |lo )/i,"").toLocaleUpperCase(P.dil);
+ if(!/^\p{L}{2,10}$/u.test(target))return;
+ const mix=[...target].sort(()=>Math.random()-.5);
+ $("extra").innerHTML=`<div class="bonus"><b>${fast?T.fast:""}${T.bonus}</b><div id="built"></div><div id="lettername" aria-live="polite"></div><div class="row" id="tiles"></div></div>`;
+ let got="";
+ mix.forEach(ch=>{const b=document.createElement("button");b.className="btn";b.textContent=ch;
+  b.onclick=async()=>{
+   stopLesson();const name=letterName(ch),right=ch===target[got.length];
+   $("lettername").textContent=T.letter(ch,name);
+   if(right){got+=ch;b.disabled=true;b.style.opacity=.25;$("built").textContent=got;sfx.pick(got.length-1)}else sfx.wrong();
+   const me=run;await say(name,.85);
+   if(right&&got===target&&me===run){$("built").textContent=got+" ✓";sfx.win();confetti();setTimeout(()=>{if(me===run)say(word,.8)},450)}
+  };
+  $("tiles").appendChild(b)});
+}
+function begin(){active=firstOpen();order=[...L().harfler];shuffle();start=Date.now();draw()}
+function next(){
+ run++;timers.forEach(clearTimeout);TTS?.cancel();$("veil").style.display="none";
+ if(S.found.length===L().kelimeler.length){S.level=(S.level+1)%P.bolumler.length;S.found=[];S.hints=[];save();begin();return}
+ active=firstOpen();start=Date.now();save();draw();
+}
+function shuffle(){order=order.map(c=>[Math.random(),c]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);wheel()}
+$("shuffle").onclick=()=>{sfx.shuffle();shuffle()};
+function muteLabel(){$("mute").textContent=muted?T.fxOff:T.fxOn;$("mute").setAttribute("aria-pressed",String(!muted))}
+$("mute").onclick=()=>{muted=!muted;try{localStorage.setItem("mimo-sessiz",muted?"1":"0")}catch(e){}muteLabel();sfx.hint()};
+muteLabel();$("send").onclick=submit;
+$("hint").onclick=()=>{if(!P)return;const o=openKeys(),c=cellsOf(L().kelimeler[active]).find(c=>!o[c.k]);if(c){sfx.hint();S.hints.push(c.k);save();draw();$("hint").classList.remove("nudge")}};
+function confetti(){
+ if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ const c=$("fx"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;
+ const p=Array.from({length:140},()=>({x:c.width/2,y:c.height*.4,vx:(Math.random()-.5)*14,vy:Math.random()*-13-2,col:["#ffcb3d","#ff5d6c","#2fbf7f","#3f6df0","#fff"][Math.random()*5|0]}));
+ let n=0;(function f(){x.clearRect(0,0,c.width,c.height);p.forEach(q=>{q.vy+=.35;q.x+=q.vx;q.y+=q.vy;x.fillStyle=q.col;x.fillRect(q.x,q.y,8,5)});if(++n<110)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})();
+}
+setInterval(()=>{if(!P||$("veil").style.display==="block")return;const s=Math.round((Date.now()-start)/1000);$("time").textContent=s+" "+T.sec;$("hint").classList.toggle("nudge",s>35&&s<60)},1000);
+const json=async u=>{const r=await fetch(u,{cache:"no-cache"});if(!r.ok)throw new Error(u+" "+r.status);return r.json()};
+async function load(anadil,dil,seviye){
+ native=anadil;T=UI[native];document.documentElement.lang=native;document.title=T.title;document.querySelector("h1").textContent=T.title;
+ ["shuffle","hint","send"].forEach(k=>$(k).textContent=T[k]);$("help").textContent=T.help;muteLabel();
+ $("native").value=native;
+ const t=$("target");t.innerHTML="";Object.keys(UI).filter(k=>k!==native).forEach(k=>t.add(new Option(LANG[native][k],k)));
+ if(dil===native||!UI[dil])dil=t.options[0].value;t.value=dil;
+ if(!["A1","A2","B1","B2","C1"].includes(seviye))seviye="A1";$("level").value=seviye;
+ const data=await json(`paketler/${native}-${seviye}.json`);
+ P={...data,dil,id:`${native}-${dil}-${seviye}`};
+ let saved={};try{saved=JSON.parse(read("mimo-"+P.id))||{}}catch(e){}
+ S=Object.assign({level:0,found:[],hints:[]},saved);
+ if(!P.bolumler[S.level]||S.found.length>=L().kelimeler.length){S.level=0;S.found=[];S.hints=[]}
+ $("draft").textContent=T.draft;save();begin();
+}
+const choose=()=>{const n=$("native").value;load(n,$("target").value,$("level").value).catch(fail)};
+$("native").onchange=$("target").onchange=$("level").onchange=e=>{e.target.blur();choose()};
+function fail(e){console.error(e);$("clue").textContent=T.fail}
+let pick;try{pick=JSON.parse(read("mimo-secim"))}catch(e){}
+const browser=(navigator.language||"tr").slice(0,2);
+load(...(pick||[UI[browser]?browser:"tr","fr","A1"])).catch(fail);
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "mimo-kelime-avi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "uret": "node uret.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

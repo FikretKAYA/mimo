@@ -1,0 +1,103 @@
+#TABLE
+table|Où poses-tu ton assiette ?|masa|Ekmek masada.|the table|The bread is on the table.|Le pain est sur la table.
+bal|Où danse-t-on en soirée ?|balo|Balo güzel.|the ball|The ball is nice.|Le bal est beau.
+et|Petit mot pour ajouter ?|ve|Sen ve ben.|and|You and me.|Toi et moi.
+#PORTE
+porte|Par où entres-tu ?|kapı|Kapı açık.|the door|The door is open.|La porte est ouverte.
+port|Où arrivent les bateaux ?|liman|Liman büyük.|the harbour|The harbour is big.|Le port est grand.
+pot|Où met-on une plante ?|saksı|Saksı boş.|the pot|The pot is empty.|Le pot est vide.
+trop|Plus que nécessaire ?|fazla|Bu çok fazla.|too much|It is too much.|C'est trop.
+or|Métal jaune précieux ?|altın|Bu altın.|gold|This is gold.|C'est de l'or.
+#LIVRE
+livre|Que lis-tu ?|kitap|Bir kitap okuyorum.|the book|I read a book.|Je lis un livre.
+lire|Que fais-tu avec un livre ?|okumak|Okumayı seviyorum.|to read|I like to read.|J'aime lire.
+rive|Le bord d'une rivière ?|kıyı|Kıyı yakın.|the bank|The bank is near.|La rive est proche.
+vie|De la naissance à la mort ?|hayat|Hayat güzel.|life|Life is beautiful.|La vie est belle.
+#CHIEN
+chien|Quel animal aboie ?|köpek|Köpek havlıyor.|the dog|The dog barks.|Le chien aboie.
+niche|La maison du chien ?|köpek kulübesi|Kulübe küçük.|the kennel|The kennel is small.|La niche est petite.
+chine|Grand pays d'Asie avec la Grande Muraille ?|Çin|Çin çok büyük.|China|China is very big.|La Chine est très grande.
+nie|Il dit que ce n'est pas vrai : il… ?|inkâr ediyor|O inkâr ediyor.|denies|He denies it.|Il nie.
+#ROUTE
+route|Où roulent les voitures ?|yol|Yol uzun.|the road|The road is long.|La route est longue.
+roue|Ce qui tourne sous la voiture ?|tekerlek|Tekerlek yuvarlak.|the wheel|The wheel is round.|La roue est ronde.
+trou|Une ouverture dans le sol ?|çukur|Çukur derin.|the hole|The hole is deep.|Le trou est profond.
+tour|Haute construction, comme Eiffel ?|kule|Kule yüksek.|the tower|The tower is tall.|La tour est haute.
+or|Métal jaune précieux ?|altın|Bu altın.|gold|This is gold.|C'est de l'or.
+#PLAGE
+plage|Où y a-t-il du sable au bord de la mer ?|plaj|Plaj güzel.|the beach|The beach is nice.|La plage est belle.
+page|Une feuille d'un livre ?|sayfa|Sayfayı çevir.|the page|Turn the page.|Tourne la page.
+gel|Quand l'eau devient glace dehors ?|don|Bu gece don var.|the frost|There is frost tonight.|Il y a du gel.
+#CARTE
+carte|Que montre les rues d'une ville ?|harita|Haritaya bak.|the map|Look at the map.|Regarde la carte.
+arc|Il lance des flèches ?|yay|Yay eski.|the bow|The bow is old.|L'arc est vieux.
+rat|Gros rongeur gris ?|sıçan|Sıçan kaçıyor.|the rat|The rat runs away.|Le rat s'enfuit.
+car|Grand véhicule pour les voyages ?|otobüs|Otobüs geliyor.|the coach|The coach is coming.|Le car arrive.
+acte|Une partie d'une pièce de théâtre ?|perde|İlk perde uzun.|the act|The first act is long.|Le premier acte est long.
+#POIRE
+poire|Fruit vert ou jaune, large en bas ?|armut|Armut tatlı.|the pear|The pear is sweet.|La poire est sucrée.
+roi|Qui porte une couronne ?|kral|Kral yaşlı.|the king|The king is old.|Le roi est vieux.
+pie|Oiseau noir et blanc qui aime ce qui brille ?|saksağan|Saksağan uçuyor.|the magpie|The magpie flies.|La pie vole.
+pore|Petit trou de la peau ?|gözenek|Gözenek küçük.|the pore|The pore is small.|Le pore est petit.
+or|Métal jaune précieux ?|altın|Bu altın.|gold|This is gold.|C'est de l'or.
+#MAISON
+maison|Où habites-tu ?|ev|Ev büyük.|the house|The house is big.|La maison est grande.
+main|Elle a cinq doigts ?|el|Elini ver.|the hand|Give me your hand.|Donne-moi la main.
+ami|Une personne que tu aimes bien ?|arkadaş|O benim arkadaşım.|the friend|He is my friend.|C'est mon ami.
+son|Ce que tu entends ?|ses|Ses yüksek.|the sound|The sound is loud.|Le son est fort.
+mois|Janvier, par exemple ?|ay|Gelecek ay gidiyorum.|the month|I leave next month.|Je pars le mois prochain.
+#SUCRE
+sucre|Poudre blanche et douce ?|şeker|Şekersiz lütfen.|the sugar|No sugar, please.|Sans sucre, s'il vous plaît.
+rue|Entre les maisons en ville ?|sokak|Sokak sessiz.|the street|The street is quiet.|La rue est calme.
+sec|Le contraire de mouillé ?|kuru|Havlu kuru.|dry|The towel is dry.|La serviette est sèche.
+ruse|Une astuce pour tromper ?|hile|Bu bir hile.|the trick|It is a trick.|C'est une ruse.
+#LAMPE
+lampe|Elle éclaire la chambre ?|lamba|Lambayı yak.|the lamp|Turn on the lamp.|Allume la lampe.
+lame|La partie coupante du couteau ?|bıçak ağzı|Ağzı keskin.|the blade|The blade is sharp.|La lame est tranchante.
+ma|À moi, au féminin ?|benim|Benim annem.|my|My mother.|Ma mère.
+#FLEUR
+fleur|Rose ou tulipe ?|çiçek|Çiçek güzel.|the flower|The flower is beautiful.|La fleur est belle.
+feu|Il brûle et chauffe ?|ateş|Ateş sıcak.|the fire|The fire is hot.|Le feu est chaud.
+fer|Métal des clous ?|demir|Demir sert.|iron|Iron is hard.|Le fer est dur.
+#NUAGE
+nuage|Blanc ou gris dans le ciel ?|bulut|Bir bulut var.|the cloud|There is a cloud.|Il y a un nuage.
+nage|Tu avances dans l'eau : tu… ?|yüzüyorsun|Denizde yüzüyorsun.|you swim|You swim in the sea.|Tu nages dans la mer.
+une|Article féminin ?|bir|Bir elma.|a|An apple.|Une pomme.
+#SOUPE
+soupe|Plat chaud et liquide ?|çorba|Çorba sıcak.|the soup|The soup is hot.|La soupe est chaude.
+pou|Petit insecte dans les cheveux ?|bit|Bit küçük.|the louse|The louse is small.|Le pou est petit.
+sou|Une petite pièce d'argent ?|kuruş|Kuruşum yok.|the penny|I have not a penny.|Je n'ai pas un sou.
+use|Verbe : abîmer à force d'utiliser ?|yıpratır|Zaman yıpratır.|wears out|Time wears out.|Le temps use.
+pus|Liquide jaune d'une plaie ?|irin|Yarada irin var.|pus|There is pus.|Il y a du pus.
+#ORANGE
+orange|Fruit rond qui donne du jus ?|portakal|Portakal sulu.|the orange|The orange is juicy.|L'orange est juteuse.
+ange|Il a des ailes au ciel ?|melek|Sen bir meleksin.|the angel|You are an angel.|Tu es un ange.
+gare|Où prend-on le train ?|gar|Gar uzakta.|the station|The station is far.|La gare est loin.
+rage|Une très grande colère ?|öfke|Öfkesi büyük.|the rage|His rage is great.|Sa rage est grande.
+nage|Il avance dans l'eau : il… ?|yüzüyor|O yüzüyor.|swims|He swims.|Il nage.
+#EMPIRE
+pompe|Avec quoi gonfle-t-on un pneu ?|pompa|Pompa nerede?|the pump|Where is the pump?|Où est la pompe ?
+prime|De l'argent en plus au travail ?|ikramiye|İkramiye aldım.|the bonus|I got a bonus.|J'ai une prime.
+pipe|On y met du tabac ?|pipo|Pipo eski.|the pipe|The pipe is old.|La pipe est vieille.
+pire|Plus mauvais encore ?|daha kötü|Bu daha kötü.|worse|This is worse.|C'est pire.
+mer|Grande étendue d'eau salée ?|deniz|Deniz mavi.|the sea|The sea is blue.|La mer est bleue.
+#BATEAU
+bateau|Il flotte sur la mer ?|gemi|Gemi büyük.|the boat|The boat is big.|Le bateau est grand.
+beau|Le contraire de laid ?|güzel|Hava güzel.|beautiful|It is nice weather.|Il fait beau.
+tube|Cylindre du dentifrice ?|tüp|Tüp boş.|the tube|The tube is empty.|Le tube est vide.
+eau|Que bois-tu quand tu as soif ?|su|Su soğuk.|the water|The water is cold.|L'eau est froide.
+but|Au football, on marque un… ?|gol|Ne güzel gol!|the goal|What a goal!|Quel but !
+#JARDIN
+jardin|Où poussent les fleurs derrière la maison ?|bahçe|Bahçe yeşil.|the garden|The garden is green.|Le jardin est vert.
+nid|La maison de l'oiseau ?|yuva|Yuva küçük.|the nest|The nest is small.|Le nid est petit.
+ni|« … oui … non » ?|ne … ne|Ne o ne bu.|neither|Neither one.|Ni l'un ni l'autre.
+#TRAIN
+train|Il roule sur des rails ?|tren|Tren geliyor.|the train|The train is coming.|Le train arrive.
+tir|L'action de tirer avec une arme ?|atış|İyi atış.|the shot|Good shot.|Bon tir.
+air|Ce que tu respires ?|hava|Hava temiz.|the air|The air is clean.|L'air est pur.
+art|La peinture et la musique ?|sanat|Sanatı severim.|art|I love art.|J'aime l'art.
+#POULET
+poulet|Quelle volaille mange-t-on rôtie ?|tavuk|Tavuk yiyoruz.|the chicken|We eat chicken.|On mange du poulet.
+loup|Il hurle à la lune ?|kurt|Kurt uluyor.|the wolf|The wolf howls.|Le loup hurle.
+pot|Où met-on une plante ?|saksı|Saksı boş.|the pot|The pot is empty.|Le pot est vide.
+tout|Le contraire de rien ?|her şey|Her şey yolunda.|everything|Everything is fine.|Tout va bien.

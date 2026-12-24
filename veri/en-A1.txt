@@ -1,0 +1,107 @@
+#HEART
+heart|What beats in your chest?|kalp|Kalbim atıyor.|le cœur|Mon cœur bat.|My heart beats.
+ear|What do you hear with?|kulak|Kulağım ağrıyor.|l'oreille|J'ai mal à l'oreille.|My ear hurts.
+hat|What do you wear on your head?|şapka|Şapka güzel.|le chapeau|Le chapeau est beau.|The hat is nice.
+tea|A hot drink made from leaves?|çay|Çay sıcak.|le thé|Le thé est chaud.|The tea is hot.
+eat|What do you do with food?|yemek|Yemek istiyorum.|manger|Je veux manger.|I want to eat.
+#PLATE
+plate|What do you put food on?|tabak|Tabak temiz.|l'assiette|L'assiette est propre.|The plate is clean.
+leaf|What is green and grows on a tree?|yaprak|Yaprak yeşil.|la feuille|La feuille est verte.|The leaf is green.
+pet|An animal that lives at home?|evcil hayvan|Evcil hayvanım var.|l'animal|J'ai un animal.|I have a pet.
+tap|Water comes out of it in the kitchen?|musluk|Musluk açık.|le robinet|Le robinet est ouvert.|The tap is on.
+late|The opposite of early?|geç|Geç kaldım.|en retard|Je suis en retard.|I am late.
+#BREAD
+bread|What do you make sandwiches with?|ekmek|Ekmek taze.|le pain|Le pain est frais.|The bread is fresh.
+bed|Where do you sleep?|yatak|Yatak yumuşak.|le lit|Le lit est doux.|The bed is soft.
+red|The colour of a tomato?|kırmızı|Araba kırmızı.|rouge|La voiture est rouge.|The car is red.
+bear|A big animal that loves honey?|ayı|Ayı büyük.|l'ours|L'ours est grand.|The bear is big.
+read|What do you do with a book?|okumak|Okumayı severim.|lire|J'aime lire.|I like to read.
+#HORSE
+horse|Which animal can you ride?|at|At hızlı.|le cheval|Le cheval est rapide.|The horse is fast.
+shoe|What do you wear on your foot?|ayakkabı|Ayakkabım yeni.|la chaussure|Ma chaussure est neuve.|My shoe is new.
+rose|A flower with thorns?|gül|Gül güzel.|la rose|La rose est belle.|The rose is beautiful.
+her|Belonging to a woman?|onun (kadın)|Onun çantası.|son, sa|C'est son sac.|This is her bag.
+#STONE
+stone|A small hard piece of rock?|taş|Taş ağır.|la pierre|La pierre est lourde.|The stone is heavy.
+nose|What do you smell with?|burun|Burnum soğuk.|le nez|J'ai le nez froid.|My nose is cold.
+note|A short written message?|not|Bir not bıraktım.|le mot|J'ai laissé un mot.|I left a note.
+ten|The number after nine?|on|On yaşındayım.|dix|J'ai dix ans.|I am ten.
+net|What do fishermen catch fish with?|ağ|Ağ dolu.|le filet|Le filet est plein.|The net is full.
+#EARTH
+earth|The planet we live on?|dünya|Dünya yuvarlak.|la Terre|La Terre est ronde.|The Earth is round.
+heat|What the sun gives in summer?|sıcaklık|Sıcaklık yüksek.|la chaleur|La chaleur est forte.|The heat is strong.
+rat|A large mouse-like animal?|sıçan|Sıçan küçük.|le rat|Le rat est petit.|The rat is small.
+art|Painting and music are…?|sanat|Sanatı severim.|l'art|J'aime l'art.|I like art.
+#WATER
+water|What do you drink when thirsty?|su|Su soğuk.|l'eau|L'eau est froide.|The water is cold.
+wet|The opposite of dry?|ıslak|Saçım ıslak.|mouillé|Mes cheveux sont mouillés.|My hair is wet.
+war|The opposite of peace?|savaş|Savaş kötüdür.|la guerre|La guerre est terrible.|War is terrible.
+raw|Not cooked?|çiğ|Balık çiğ.|cru|Le poisson est cru.|The fish is raw.
+#SPOON
+spoon|What do you eat soup with?|kaşık|Kaşık küçük.|la cuillère|La cuillère est petite.|The spoon is small.
+soon|In a short time?|yakında|Yakında görüşürüz.|bientôt|À bientôt.|See you soon.
+son|A male child?|oğul|Oğlum okulda.|le fils|Mon fils est à l'école.|My son is at school.
+nose|What do you smell with?|burun|Burnum soğuk.|le nez|J'ai le nez froid.|My nose is cold.
+pop|A short word for popular music?|pop|Pop dinliyorum.|la pop|J'écoute de la pop.|I listen to pop.
+#TRAIN
+train|It runs on rails?|tren|Tren geliyor.|le train|Le train arrive.|The train is coming.
+rain|Water falling from the sky?|yağmur|Yağmur yağıyor.|la pluie|La pluie tombe.|The rain is falling.
+ant|A tiny insect that works hard?|karınca|Karınca küçük.|la fourmi|La fourmi est petite.|The ant is small.
+air|What we breathe?|hava|Hava temiz.|l'air|L'air est pur.|The air is clean.
+tin|A metal food container?|teneke kutu|Kutu boş.|la boîte|La boîte est vide.|The tin is empty.
+#SMILE
+smile|What your face does when happy?|gülümseme|Gülümsemen güzel.|le sourire|Ton sourire est beau.|Your smile is nice.
+mile|About 1.6 kilometres?|mil|Bir mil yürüdüm.|le mille|J'ai marché un mille.|I walked a mile.
+lime|A small green sour fruit?|misket limonu|Misket limonu ekşi.|le citron vert|Le citron vert est acide.|The lime is sour.
+isle|A small island (poetic)?|adacık|Adacık uzakta.|l'îlot|L'îlot est loin.|The isle is far.
+#CHAIR
+chair|What do you sit on?|sandalye|Sandalye boş.|la chaise|La chaise est libre.|The chair is free.
+hair|What grows on your head?|saç|Saçım uzun.|les cheveux|Mes cheveux sont longs.|My hair is long.
+car|It has four wheels?|araba|Arabam eski.|la voiture|Ma voiture est vieille.|My car is old.
+arc|A curved line?|yay|Güzel bir yay.|l'arc|C'est un bel arc.|It is a nice arc.
+#MOUSE
+mouse|A small animal that likes cheese?|fare|Fare küçük.|la souris|La souris est petite.|The mouse is small.
+some|A little, not all?|biraz|Biraz su, lütfen.|un peu de|Un peu d'eau, s'il vous plaît.|Some water, please.
+sum|The result of adding?|toplam|Toplam on.|la somme|La somme est dix.|The sum is ten.
+use|What you do with a tool?|kullanmak|Kullanmak kolay.|utiliser|C'est facile à utiliser.|It is easy to use.
+#PEACH
+peach|A soft fruit with fuzzy skin?|şeftali|Şeftali tatlı.|la pêche|La pêche est sucrée.|The peach is sweet.
+cheap|Not expensive?|ucuz|Bu ucuz.|pas cher|Ce n'est pas cher.|This is cheap.
+cape|A coat without sleeves?|pelerin|Pelerin siyah.|la cape|La cape est noire.|The cape is black.
+ape|A large monkey without a tail?|maymun|Maymun güçlü.|le singe|Le singe est fort.|The ape is strong.
+#NIGHT
+night|When is it dark?|gece|İyi geceler.|la nuit|Bonne nuit.|Good night.
+thin|Not fat or thick?|ince|Kitap ince.|mince|Le livre est mince.|The book is thin.
+hit|To strike something?|vurmak|Topa vurmak istiyorum.|frapper|Je veux frapper le ballon.|I want to hit the ball.
+tin|A metal food container?|teneke kutu|Kutu boş.|la boîte|La boîte est vide.|The tin is empty.
+#FLOUR
+flour|What is bread made from?|un|Un lazım.|la farine|Il faut de la farine.|We need flour.
+four|The number after three?|dört|Dört kardeşiz.|quatre|Nous sommes quatre.|We are four.
+foul|A breaking of rules in sport?|faul|Bu faul.|la faute|C'est une faute.|That is a foul.
+our|Belonging to us?|bizim|Bizim evimiz.|notre|C'est notre maison.|This is our house.
+#SHEET
+sheet|What covers a bed?|çarşaf|Çarşaf temiz.|le drap|Le drap est propre.|The sheet is clean.
+tree|A tall plant with a trunk?|ağaç|Ağaç yüksek.|l'arbre|L'arbre est haut.|The tree is tall.
+see|What your eyes do?|görmek|Seni görmek güzel.|voir|C'est bon de te voir.|It is nice to see you.
+she|The pronoun for a woman?|o (kadın)|O doktor.|elle|Elle est médecin.|She is a doctor.
+#BOAT
+boat|It floats on water?|tekne|Tekne küçük.|le bateau|Le bateau est petit.|The boat is small.
+bat|It flies at night?|yarasa|Yarasa uçuyor.|la chauve-souris|La chauve-souris vole.|The bat is flying.
+tab|A page open in your browser?|sekme|Sekmeyi kapat.|l'onglet|Ferme l'onglet.|Close the tab.
+#CANDLE
+candle|What do you light on a cake?|mum|Mum yanıyor.|la bougie|La bougie brûle.|The candle is burning.
+dance|What you do to music?|dans etmek|Dans etmek istiyorum.|danser|Je veux danser.|I want to dance.
+clean|The opposite of dirty?|temiz|Oda temiz.|propre|La chambre est propre.|The room is clean.
+land|Ground, not sea?|kara|Kara göründü.|la terre|La terre est en vue.|There is land.
+lane|A narrow road?|dar yol|Yol dar.|l'allée|L'allée est étroite.|The lane is narrow.
+#PLANET
+plane|It flies in the sky with wings?|uçak|Uçak kalkıyor.|l'avion|L'avion décolle.|The plane takes off.
+plant|A living thing in a pot?|bitki|Bitki büyüyor.|la plante|La plante pousse.|The plant is growing.
+ant|A tiny insect that works hard?|karınca|Karınca küçük.|la fourmi|La fourmi est petite.|The ant is small.
+pen|What do you write with?|kalem|Kalemim mavi.|le stylo|Mon stylo est bleu.|My pen is blue.
+pan|What do you fry eggs in?|tava|Tava sıcak.|la poêle|La poêle est chaude.|The pan is hot.
+#CLOUD
+cloud|White or grey thing in the sky?|bulut|Gökte bir bulut var.|le nuage|Il y a un nuage.|There is a cloud.
+cold|The opposite of hot?|soğuk|Hava soğuk.|froid|Il fait froid.|It is cold.
+old|The opposite of young?|yaşlı|Köpeğim yaşlı.|vieux|Mon chien est vieux.|My dog is old.
+loud|The opposite of quiet?|gürültülü|Müzik çok gürültülü.|fort|La musique est très forte.|The music is very loud.

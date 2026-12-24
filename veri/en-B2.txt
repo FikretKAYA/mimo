@@ -1,0 +1,98 @@
+#CONCERN
+concern|Something that worries you?|endişe|Ciddi bir endişe.|l'inquiétude|C'est une vraie inquiétude.|It is a real concern.
+cone|A shape for ice cream?|külah|Bir külah dondurma.|le cornet|Un cornet de glace.|An ice cream cone.
+once|One time only?|bir kez|Onu bir kez gördüm.|une fois|Je l'ai vu une fois.|I saw him once.
+core|The central part?|öz|Sorunun özü.|le cœur|Le cœur du problème.|The core of the problem.
+#OUTCOME
+outcome|The final result of something?|sonuç|Sonuç belli değil.|l'issue|L'issue est incertaine.|The outcome is uncertain.
+come|To move towards here?|gelmek|Gelebilir misin?|venir|Peux-tu venir ?|Can you come?
+mute|Unable or unwilling to speak?|sessiz|Sessiz kaldı.|muet|Il est resté muet.|He stayed mute.
+cute|Sweet and attractive?|sevimli|Sevimli bir köpek.|mignon|Un chien mignon.|A cute dog.
+#INSIGHT
+insight|A deep understanding of something?|kavrayış|Derin bir kavrayış.|la perspicacité|Il fait preuve de perspicacité.|He shows real insight.
+sight|The ability to see?|görme|Görme duyusu.|la vue|Il a perdu la vue.|He lost his sight.
+sing|To make music with your voice?|şarkı söylemek|Şarkı söylerim.|chanter|Je chante.|I sing.
+thing|An object or a matter?|şey|Bir şey daha.|la chose|Encore une chose.|One more thing.
+#IMPACT
+impact|A strong effect on something?|etki|Etkisi büyük.|l'impact|L'impact est énorme.|The impact is huge.
+pact|A formal agreement?|antlaşma|Antlaşma imzalandı.|le pacte|Le pacte est signé.|The pact is signed.
+camp|A place with tents?|kamp|Kamp kurduk.|le camp|Nous avons monté le camp.|We set up camp.
+map|A drawing of an area?|harita|Haritaya bak.|la carte|Regarde la carte.|Look at the map.
+#THREAT
+threat|A warning of possible harm?|tehdit|Büyük bir tehdit.|la menace|C'est une grande menace.|It is a great threat.
+heart|It pumps your blood?|kalp|Kalbim hızlı atıyor.|le cœur|Mon cœur bat vite.|My heart beats fast.
+earth|The planet we live on?|dünya|Dünya ısınıyor.|la Terre|La Terre se réchauffe.|The Earth is warming.
+rate|A speed or a percentage?|oran|Oran düştü.|le taux|Le taux a baissé.|The rate has fallen.
+#DECLINE
+decline|To become less or worse?|düşüş|Satışlar düşüyor.|le déclin|Les ventes sont en déclin.|Sales are in decline.
+clean|Not dirty?|temiz|Temiz enerji.|propre|Une énergie propre.|Clean energy.
+line|A long thin mark?|çizgi|Bir çizgi çek.|la ligne|Trace une ligne.|Draw a line.
+idle|Not working or doing nothing?|boşta|Makineler boşta.|à l'arrêt|Les machines sont à l'arrêt.|The machines are idle.
+#AWARE
+aware|Knowing that something exists?|farkında|Riskin farkındayım.|conscient|Je suis conscient du risque.|I am aware of the risk.
+wear|To have clothes on?|giymek|Palto giyiyorum.|porter|Je porte un manteau.|I wear a coat.
+area|A part of a town or a surface?|bölge|Sakin bir bölge.|la zone|C'est une zone calme.|It is a quiet area.
+war|Armed fighting between nations?|savaş|Savaş bitti.|la guerre|La guerre est finie.|The war is over.
+#REDUCE
+reduce|To make something smaller?|azaltmak|Atığı azaltmalıyız.|réduire|Nous devons réduire les déchets.|We must reduce waste.
+rude|Not polite?|kaba|Çok kaba davrandı.|impoli|Il a été impoli.|He was rude.
+cure|A way to make someone well?|tedavi|Tedavisi yok.|le remède|Il n'y a pas de remède.|There is no cure.
+#POLICY
+policy|A plan of action of a government or company?|politika|Yeni bir politika.|la politique|Une nouvelle politique.|A new policy.
+copy|To make the same again?|kopyalamak|Dosyayı kopyala.|copier|Copie le fichier.|Copy the file.
+oil|A fuel from under the ground?|petrol|Petrol pahalı.|le pétrole|Le pétrole est cher.|Oil is expensive.
+#ENSURE
+ensure|To make certain that something happens?|sağlamak|Güvenliği sağlamalıyız.|assurer|Nous devons assurer la sécurité.|We must ensure safety.
+sure|Having no doubt?|emin|Eminim.|sûr|J'en suis sûr.|I am sure.
+user|A person who uses something?|kullanıcı|Kullanıcı memnun.|l'utilisateur|L'utilisateur est satisfait.|The user is happy.
+run|To manage a business?|işletmek|Bir dükkân işletiyor.|gérer|Il gère une boutique.|He runs a shop.
+#INVEST
+invest|To put money in to make more?|yatırım yapmak|Eğitime yatırım yapın.|investir|Il faut investir dans l'éducation.|We should invest in education.
+vine|The plant that grapes grow on?|asma|Asma büyüyor.|la vigne|La vigne pousse.|The vine is growing.
+nest|A bird's home?|yuva|Yuvada yumurta var.|le nid|Il y a des œufs dans le nid.|There are eggs in the nest.
+site|A page or place on the internet?|site|Siteyi ziyaret et.|le site|Visite le site.|Visit the site.
+#STRAIN
+strain|Pressure that is hard to bear?|zorlanma|Ekonomi zorlanıyor.|la tension|L'économie est sous tension.|The economy is under strain.
+train|To teach a skill by practice?|eğitmek|Personeli eğitiyorlar.|former|Ils forment le personnel.|They train the staff.
+stair|One step of a set going up?|basamak|Basamak kırık.|la marche|La marche est cassée.|The stair is broken.
+rain|Water from the clouds?|yağmur|Yağmur beklentisi.|la pluie|On attend la pluie.|We are expecting rain.
+#PREVENT
+prevent|To stop something from happening?|önlemek|Kazaları önlemek.|empêcher|Il faut empêcher les accidents.|We must prevent accidents.
+event|Something important that happens?|etkinlik|Etkinlik iptal.|l'événement|L'événement est annulé.|The event is cancelled.
+never|Not at any time?|asla|Asla unutmam.|jamais|Je n'oublierai jamais.|I will never forget.
+rent|What you pay for a flat?|kira|Kira sözleşmesi.|le loyer|Le contrat de loyer.|The rent agreement.
+#LAUNCH
+launch|To start a new product?|piyasaya sürmek|Yeni ürünü sürüyorlar.|lancer|Ils vont lancer le produit.|They will launch the product.
+lunch|The midday meal?|öğle yemeği|Öğle yemeği hazır.|le déjeuner|Le déjeuner est prêt.|Lunch is ready.
+haul|To pull something heavy?|sürüklemek|Ağı çekiyorlar.|haler|Ils halent le filet.|They haul the net.
+clan|A large family group?|aşiret|Güçlü bir aşiret.|le clan|C'est un clan puissant.|It is a powerful clan.
+#SECURE
+secure|Safe and protected?|güvenli|Güvenli bağlantı.|sécurisé|Une connexion sécurisée.|A secure connection.
+rescue|To save from danger?|kurtarmak|Kediyi kurtardılar.|sauver|Ils ont sauvé le chat.|They rescued the cat.
+cure|A way to make someone well?|tedavi|Bir tedavi arıyorlar.|le remède|Ils cherchent un remède.|They seek a cure.
+user|A person who uses something?|kullanıcı|Yeni kullanıcı.|l'utilisateur|Un nouvel utilisateur.|A new user.
+#NOTICE
+notice|To see or become aware of something?|fark etmek|Fark etmedim.|remarquer|Je n'ai rien remarqué.|I did not notice.
+note|A short written message?|not|Bir not bıraktım.|le mot|J'ai laissé un mot.|I left a note.
+tone|The quality of a voice?|ton|Ses tonu sert.|le ton|Son ton est sec.|His tone is sharp.
+coin|A piece of metal money?|madeni para|Bir madeni para.|la pièce|Une pièce de monnaie.|A coin.
+#DEMAND
+demand|What people want to buy?|talep|Talep arttı.|la demande|La demande a augmenté.|Demand has risen.
+amend|To change a law or text slightly?|değiştirmek|Yasayı değiştirdiler.|amender|Ils ont amendé la loi.|They amended the law.
+made|The past of "make"?|yaptım|Bir hata yaptım.|fait|J'ai fait une erreur.|I made a mistake.
+name|What you are called?|ad|Adını söyle.|le nom|Dis ton nom.|Say your name.
+#SHIFT
+shift|A change in position or opinion?|kayma|Görüşte bir kayma.|le changement|Un changement d'opinion.|A shift in opinion.
+fish|An animal that swims?|balık|Balık tutuyor.|le poisson|Il pêche du poisson.|He catches fish.
+fit|In good health?|formda|Formda kalıyorum.|en forme|Je reste en forme.|I keep fit.
+hit|A great success?|hit|Büyük bir hit.|le tube|C'est un grand tube.|It is a big hit.
+#RELIEF
+relief|The feeling when worry goes away?|rahatlama|Büyük bir rahatlama.|le soulagement|Quel soulagement !|What a relief!
+life|The time you are alive?|hayat|Hayat devam ediyor.|la vie|La vie continue.|Life goes on.
+fire|To remove someone from a job?|işten çıkarmak|Onu işten çıkardılar.|licencier|Ils l'ont licencié.|They had to fire him.
+file|A collection of documents?|dosya|Dosyayı aç.|le dossier|Ouvre le dossier.|Open the file.
+#OPINION
+opinion|What you think about something?|görüş|Bence haklı.|l'avis|Donne ton avis.|Give your opinion.
+point|The main idea of what someone says?|asıl nokta|Asıl noktayı kaçırdın.|l'essentiel|Tu passes à côté de l'essentiel.|You miss the point.
+onion|A vegetable that makes you cry?|soğan|Soğan doğruyorum.|l'oignon|Je coupe un oignon.|I am chopping an onion.
+pin|A small sharp metal fastener?|toplu iğne|İğne battı.|l'épingle|L'épingle m'a piqué.|The pin pricked me.

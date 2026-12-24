@@ -1,0 +1,99 @@
+#PAZAR
+pazar|Alışverişe gidilen tatil günü?|dimanche|Dimanche, je me repose.|Sunday|On Sunday I rest.|Pazar günü dinlenirim.
+para|Cüzdanda ne taşırsın?|l'argent|Je n'ai pas d'argent.|money|I have no money.|Param yok.
+arpa|Bira yapılan tahıl?|l'orge|On cultive l'orge.|barley|They grow barley.|Arpa ekiyorlar.
+zar|Tavlada ne atılır?|le dé|Lance le dé.|the dice|Roll the dice.|Zarı at.
+#KONUK
+konuk|Eve gelen misafir?|l'invité|L'invité arrive.|the guest|The guest is arriving.|Konuk geliyor.
+koku|Burnunla ne alırsın?|l'odeur|Cette odeur est agréable.|the smell|This smell is nice.|Bu koku hoş.
+konu|Konuşulan şey, mevzu?|le sujet|C'est un bon sujet.|the topic|It is a good topic.|İyi bir konu.
+oku|Kitabı ne yaparsın? (emir)|lis|Lis ce livre.|read|Read this book.|Bu kitabı oku.
+#KARAR
+karar|Düşünüp verdiğin hüküm?|la décision|C'est une bonne décision.|the decision|It is a good decision.|İyi bir karar.
+arka|Ön'ün tersi?|l'arrière|Assieds-toi à l'arrière.|the back|Sit in the back.|Arkaya otur.
+kara|Beyazın tersi?|noir|Le chat est noir.|black|The cat is black.|Kedi kara.
+kar|Kışın yağan beyaz şey?|la neige|La neige fond.|the snow|The snow is melting.|Kar eriyor.
+#KOYUN
+koyun|Yününden kazak yapılan hayvan?|le mouton|Le mouton a de la laine.|the sheep|The sheep has wool.|Koyunun yünü var.
+oyun|Eğlenmek için ne oynanır?|le jeu|Ce jeu est amusant.|the game|This game is fun.|Bu oyun eğlenceli.
+yok|Var'ın tersi?|il n'y a pas|Il n'y a pas de lait.|there is no|There is no milk.|Süt yok.
+koy|Denizin karaya sokulan küçük yeri?|la baie|La baie est calme.|the bay|The bay is calm.|Koy sakin.
+#TATİL
+tatil|Okulun kapalı olduğu dinlenme zamanı?|les vacances|Bonnes vacances !|the holiday|Have a nice holiday.|İyi tatiller.
+tat|Dilinle neyi alırsın?|le goût|Ce plat a bon goût.|the taste|This dish tastes good.|Bu yemeğin tadı güzel.
+alt|Üstün tersi?|le bas|Regarde en bas.|the bottom|Look at the bottom.|Alta bak.
+#KİRAZ
+kiraz|Küçük, kırmızı, saplı meyve?|la cerise|Les cerises sont sucrées.|the cherry|Cherries are sweet.|Kirazlar tatlı.
+kira|Ev sahibine her ay ne ödenir?|le loyer|Je paie le loyer.|the rent|I pay the rent.|Kira ödüyorum.
+kriz|Ani ve zor durum?|la crise|C'est une crise.|the crisis|It is a crisis.|Bu bir kriz.
+iz|Parmağın camda ne bırakır?|la trace|Il y a une trace.|the mark|There is a mark.|Bir iz var.
+#DOLAP
+dolap|Giysilerini nereye asarsın?|l'armoire|La chemise est dans l'armoire.|the wardrobe|The shirt is in the wardrobe.|Gömlek dolapta.
+oda|Evin kapıyla ayrılan bölümü?|la chambre|Ma chambre est claire.|the room|My room is bright.|Odam aydınlık.
+dal|Ağacın kolu?|la branche|L'oiseau est sur la branche.|the branch|The bird is on the branch.|Kuş dalda.
+ad|İsim demektir?|le nom|Quel est ton nom ?|the name|What is your name?|Adın ne?
+#SEPET
+sepet|Pazarda meyve neye konur?|le panier|Le panier est plein.|the basket|The basket is full.|Sepet dolu.
+tepe|Dağdan küçük yükselti?|la colline|La maison est sur la colline.|the hill|The house is on the hill.|Ev tepede.
+set|Teniste maçın bölümü?|le set|Il gagne le premier set.|the set|He wins the first set.|İlk seti kazanıyor.
+pes|Vazgeçerken söylenen kısa söz?|j'abandonne|D'accord, j'abandonne.|I give up|All right, I give up.|Tamam, pes.
+#MEKTUP
+mektup|Zarfla gönderilen yazı?|la lettre|J'envoie une lettre.|the letter|I send a letter.|Mektup gönderiyorum.
+tek|Çift olmayan?|unique|C'est un modèle unique.|single|It is a single model.|Tek bir model.
+kum|Plajda ayağının altındaki?|le sable|Le sable est chaud.|the sand|The sand is hot.|Kum sıcak.
+pek|Çok anlamında kısa söz?|très|C'est très joli.|very|It is very pretty.|Pek güzel.
+#BARDAK
+bardak|Su neyle içilir?|le verre|Un verre d'eau, s'il vous plaît.|the glass|A glass of water, please.|Bir bardak su lütfen.
+dar|Geniş'in tersi?|étroit|La rue est étroite.|narrow|The street is narrow.|Sokak dar.
+bar|İçecek satılan yer?|le bar|On se retrouve au bar.|the bar|We meet at the bar.|Barda buluşalım.
+arka|Ön'ün tersi?|l'arrière|Assieds-toi à l'arrière.|the back|Sit in the back.|Arkaya otur.
+#TRAFİK
+trafik|Yollardaki araç yoğunluğu?|la circulation|La circulation est dense.|the traffic|The traffic is heavy.|Trafik yoğun.
+tarif|Yemeğin nasıl yapıldığını anlatan?|la recette|Donne-moi la recette.|the recipe|Give me the recipe.|Tarifi ver.
+kart|Ödeme yaptığın plastik?|la carte|Je paie par carte.|the card|I pay by card.|Kartla ödüyorum.
+fit|Formda, zinde?|en forme|Il est en forme.|fit|He is fit.|O fit.
+#YASTIK
+yastık|Uyurken başının altına ne koyarsın?|l'oreiller|L'oreiller est doux.|the pillow|The pillow is soft.|Yastık yumuşak.
+sık|Seyrek'in tersi?|fréquent|C'est fréquent ici.|frequent|It is frequent here.|Burada sık olur.
+yat|Lüks gezi teknesi?|le yacht|Le yacht est blanc.|the yacht|The yacht is white.|Yat beyaz.
+yas|Ölen biri için tutulan üzüntü?|le deuil|La famille est en deuil.|mourning|The family is in mourning.|Aile yasta.
+#CÜZDAN
+cüzdan|Parayı ve kartları neye koyarsın?|le portefeuille|J'ai perdu mon portefeuille.|the wallet|I lost my wallet.|Cüzdanımı kaybettim.
+dün|Bugünden önceki gün?|hier|Hier, il a plu.|yesterday|It rained yesterday.|Dün yağmur yağdı.
+can|Yaşam gücü, hayat?|la vie|Il m'a sauvé la vie.|the life|He saved my life.|Canımı kurtardı.
+naz|İsteksiz görünme, kapris?|les manières|Elle fait des manières.|coyness|She is playing coy.|Naz yapıyor.
+#PEYNİR
+peynir|Sütten yapılan kahvaltılık?|le fromage|J'adore le fromage.|the cheese|I love cheese.|Peynire bayılırım.
+yeni|Eski'nin tersi?|nouveau|J'ai un nouveau travail.|new|I have a new job.|Yeni bir işim var.
+yer|Üstünde durduğumuz zemin?|le sol|Le sol est mouillé.|the floor|The floor is wet.|Yer ıslak.
+pire|Kedilerde zıplayan küçük böcek?|la puce|Le chat a des puces.|the flea|The cat has fleas.|Kedide pire var.
+#GÖMLEK
+gömlek|Düğmeli üst giysi?|la chemise|La chemise est propre.|the shirt|The shirt is clean.|Gömlek temiz.
+göl|Karayla çevrili durgun su?|le lac|On nage dans le lac.|the lake|We swim in the lake.|Gölde yüzüyoruz.
+gök|Başımızın üstündeki mavilik?|le ciel|Le ciel est bleu.|the sky|The sky is blue.|Gök mavi.
+kel|Başında saç olmayan?|chauve|Il est chauve.|bald|He is bald.|O kel.
+#SİNEK
+sinek|Vızıldayan küçük böcek?|la mouche|La mouche m'énerve.|the fly|The fly annoys me.|Sinek beni sinirlendiriyor.
+sen|Karşındaki kişiye ne dersin?|tu|Tu es gentil.|you|You are kind.|Sen naziksin.
+kes|Makasla ne yaparsın? (emir)|coupe|Coupe le papier.|cut|Cut the paper.|Kâğıdı kes.
+ek|Sonradan eklenen parça?|le supplément|Il y a un supplément.|the extra|There is an extra.|Ek var.
+#SANDAL
+sandal|Kürekle yürütülen küçük tekne?|la barque|La barque est petite.|the rowing boat|The boat is small.|Sandal küçük.
+alan|Geniş açık yer, meydan?|l'espace|Il y a un grand espace.|the area|There is a large area.|Geniş bir alan var.
+ada|Dört yanı su olan kara?|l'île|L'île est petite.|the island|The island is small.|Ada küçük.
+sal|Kütüklerden yapılan su taşıtı?|le radeau|Le radeau flotte.|the raft|The raft floats.|Sal yüzüyor.
+#BAYRAK
+bayrak|Direkte dalgalanan ülke simgesi?|le drapeau|Le drapeau flotte.|the flag|The flag is flying.|Bayrak dalgalanıyor.
+ayak|Yürürken yere neyle basarsın?|le pied|J'ai mal au pied.|the foot|My foot hurts.|Ayağım ağrıyor.
+yara|Kesilen yerde ne oluşur?|la blessure|La blessure est légère.|the wound|The wound is small.|Yara hafif.
+kaba|Nazik olmayan?|grossier|Il est grossier.|rude|He is rude.|O kaba.
+#KAMYON
+kamyon|Yük taşıyan büyük araç?|le camion|Le camion est lourd.|the truck|The truck is heavy.|Kamyon ağır.
+mayo|Yüzerken ne giyersin?|le maillot|J'ai un nouveau maillot.|the swimsuit|I have a new swimsuit.|Yeni bir mayom var.
+yan|Bir şeyin kenar tarafı?|le côté|Assieds-toi à mon côté.|the side|Sit by my side.|Yanıma otur.
+koy|Bir şeyi yerine bırak! (emir)|pose|Pose-le ici.|put|Put it here.|Buraya koy.
+#TERLİK
+terlik|Evde ayağa ne giyilir?|la pantoufle|Où sont mes pantoufles ?|the slipper|Where are my slippers?|Terliklerim nerede?
+ilk|Birinci, en baştaki?|premier|C'est mon premier jour.|first|It is my first day.|İlk günüm.
+ter|Sıcakta deriden ne çıkar?|la sueur|La sueur coule.|sweat|The sweat is running.|Ter akıyor.
+etki|Bir şeyin yaptığı tesir?|l'effet|L'effet est rapide.|the effect|The effect is quick.|Etki hızlı.

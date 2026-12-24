@@ -1,0 +1,102 @@
+#APORIE
+aporie|Impasse d'un raisonnement ?|çıkmaz|Bu akıl yürütme çıkmazda.|the dead end|The argument is at a dead end.|Le raisonnement est une aporie.
+proie|Victime que l'on chasse ?|av|Kolay bir av.|the prey|An easy prey.|Une proie facile.
+pair|Un égal, de même rang ?|emsal|Emsalleri onu takdir ediyor.|the peer|His peers respect him.|Ses pairs l'estiment.
+pari|On y risque quelque chose ?|bahis|Riskli bir bahis.|the bet|A risky bet.|C'est un pari risqué.
+#NUANCE
+nuance|Petite différence de sens ou de couleur ?|ince fark|İnce bir fark var.|the nuance|There is a subtle difference.|Il y a une nuance.
+aune|Mesure à laquelle on juge (à l'… de) ?|ölçüt|Sonuçlara göre değerlendirilir.|the yardstick|It is judged by results.|On juge à l'aune des résultats.
+cane|La femelle du canard ?|dişi ördek|Dişi ördek yüzüyor.|the female duck|The duck is swimming.|La cane nage.
+une|Article féminin, ou première page du journal ?|manşet|Haber manşette.|the front page|The news is on the front page.|La nouvelle fait la une.
+#LUCIDE
+lucide|Qui voit les choses clairement ?|sağduyulu, bilinçli|Durumun tamamen farkında.|clear-sighted|He is clear-sighted about it.|Il reste lucide.
+ciel|Au-dessus de nos têtes ?|gökyüzü|Gökyüzü karardı.|the sky|The sky grew dark.|Le ciel s'est assombri.
+élu|Choisi par un vote ?|seçilmiş|Halkın seçtiği kişi.|the elected member|An elected representative.|Un élu du peuple.
+duel|Combat entre deux personnes ?|düello|Sözlü bir düello.|the duel|A verbal duel.|Un duel verbal.
+#PÉNURIE
+pénurie|Manque grave de quelque chose ?|kıtlık|Su kıtlığı.|the shortage|A water shortage.|Une pénurie d'eau.
+peine|Grand chagrin, ou punition ?|keder, ceza|Cezasını çekiyor.|the sentence|He is serving his sentence.|Il purge sa peine.
+ruine|Ce qui reste d'un bâtiment détruit ?|harabe|Şato harabe halinde.|the ruin|The castle is in ruins.|Le château est en ruine.
+pré|Terrain d'herbe ?|çayır|İnekler çayırda.|the meadow|The cows are in the meadow.|Les vaches sont dans le pré.
+#DILEMME
+dilemme|Choix difficile entre deux solutions ?|ikilem|İkilemde kaldım.|the dilemma|I face a dilemma.|Je suis face à un dilemme.
+mille|Dix fois cent ?|bin|Bin kere.|a thousand|A thousand times.|Mille fois.
+idem|La même chose, en un mot ?|aynen|Benim için de aynen.|ditto|Ditto for me.|Idem pour moi.
+lime|Outil pour polir les ongles ?|törpü|Törpüyü ver.|the file|Pass me the nail file.|Passe-moi la lime.
+#REQUÊTE
+requête|Demande faite avec insistance ?|talep, dilekçe|Talep reddedildi.|the request|The request was refused.|La requête a été rejetée.
+quête|Recherche longue et passionnée ?|arayış|Anlam arayışı.|the quest|The quest for meaning.|La quête du sens.
+rue|Entre les maisons en ville ?|sokak|Sokak boş.|the street|The street is empty.|La rue est vide.
+#ARDUE
+ardue|Très difficile (au féminin) ?|çetin|Çetin bir görev.|arduous|An arduous task.|Une tâche ardue.
+rude|Pénible à supporter ?|sert|Sert bir sınav.|tough|A tough test.|Une rude épreuve.
+dure|Le contraire de molle ou de facile ?|zor, sert|Hayat zor.|hard|Life is hard.|La vie est dure.
+rue|Entre les maisons en ville ?|sokak|Sokak boş.|the street|The street is empty.|La rue est vide.
+#RÉCIT
+récit|Histoire que l'on raconte ?|anlatı|Sürükleyici bir anlatı.|the account|A gripping account.|Un récit captivant.
+cité|Ville, dans un style soutenu ?|site, kent|Antik kent.|the city|The ancient city.|La cité antique.
+tic|Mouvement répété malgré soi ?|tik|Bir tiki var.|the tic|He has a tic.|Il a un tic.
+cri|Son aigu et fort ?|çığlık|Bir çığlık duydum.|the cry|I heard a cry.|J'ai entendu un cri.
+#DÉCLIN
+déclin|Perte lente de force ?|gerileme|Sanayinin gerilemesi.|the decline|The decline of industry.|Le déclin de l'industrie.
+clin|Un… d'œil ?|göz kırpma|Göz kırptı.|the wink|He gave a wink.|Il a fait un clin d'œil.
+lin|Plante qui donne un tissu ?|keten|Keten gömlek.|linen|A linen shirt.|Une chemise en lin.
+nid|La maison de l'oiseau ?|yuva|Yuva boş.|the nest|The nest is empty.|Le nid est vide.
+#AMBIGU
+ambigu|Qui a plusieurs sens possibles ?|belirsiz, iki anlamlı|İki anlamlı bir cevap.|ambiguous|An ambiguous answer.|Une réponse ambiguë.
+ami|Quelqu'un que l'on aime bien ?|dost|Eski bir dost.|the friend|An old friend.|Un vieil ami.
+gui|Plante des fêtes de fin d'année ?|ökseotu|Ökseotu astık.|mistletoe|We hung mistletoe.|On a accroché du gui.
+bug|Erreur dans un programme ?|yazılım hatası|Bir yazılım hatası var.|the bug|There is a bug.|Il y a un bug.
+#AUSTÈRE
+austère|Sévère et sans ornement ?|sade, sert|Sade bir bina.|austere|An austere building.|Un bâtiment austère.
+astre|Corps céleste comme le Soleil ?|gök cismi|Gece gök cisimleri parlar.|the heavenly body|Heavenly bodies shine at night.|Les astres brillent la nuit.
+autre|Qui n'est pas le même ?|başka|Başka bir yol.|another|Another way.|Une autre voie.
+#TENACE
+tenace|Qui ne lâche pas ?|inatçı|İnatçı bir adam.|tenacious|A tenacious man.|Un homme tenace.
+acte|Ce que l'on fait ?|eylem|Cesur bir eylem.|the act|A brave act.|Un acte courageux.
+cent|Dix fois dix ?|yüz|Yüz yıl.|a hundred|A hundred years.|Cent ans.
+#LOUABLE
+louable|Qui mérite des compliments ?|övgüye değer|Övgüye değer bir çaba.|praiseworthy|A praiseworthy effort.|Un effort louable.
+boule|Objet tout rond ?|top, küre|Bir kar topu.|the ball|A snowball.|Une boule de neige.
+aube|Le tout début du jour ?|şafak|Şafakta yola çıktık.|the dawn|We left at dawn.|Nous sommes partis à l'aube.
+bleu|La couleur du ciel ?|mavi|Deniz mavi.|blue|The sea is blue.|La mer est bleue.
+#MÉANDRE
+méandre|Courbe d'une rivière, détour ?|kıvrım|Bürokrasinin dolambaçları.|the twist|The twists of bureaucracy.|Les méandres de l'administration.
+amende|Somme à payer après une infraction ?|para cezası|Para cezası aldım.|the fine|I got a fine.|J'ai reçu une amende.
+marée|La mer qui monte et descend ?|gelgit|Gelgit yükseliyor.|the tide|The tide is rising.|La marée monte.
+rame|Elle fait avancer une barque ?|kürek|Kürek kırıldı.|the oar|The oar broke.|La rame est cassée.
+#AUDACE
+audace|Courage de prendre des risques ?|cüret|Cüretine hayranım.|boldness|I admire his boldness.|J'admire son audace.
+cause|Ce qui provoque un effet ?|neden|Nedeni bilinmiyor.|the cause|The cause is unknown.|La cause est inconnue.
+eau|Que bois-tu quand tu as soif ?|su|Su kıt.|water|Water is scarce.|L'eau est rare.
+duc|Titre de noblesse ?|dük|Dük geldi.|the duke|The duke has arrived.|Le duc est arrivé.
+#SERMENT
+serment|Promesse solennelle ?|yemin|Yemin etti.|the oath|He took an oath.|Il a prêté serment.
+terme|Fin d'une durée, ou mot précis ?|terim|Teknik bir terim.|the term|A technical term.|Un terme technique.
+reste|Ce qui demeure ?|kalan|Kalanını sonra yaparım.|the rest|I will do the rest later.|Je ferai le reste plus tard.
+mer|Grande étendue d'eau salée ?|deniz|Açık deniz.|the sea|The open sea.|La haute mer.
+#ÉPREUVE
+épreuve|Difficulté qui met à l'essai ?|sınav, zorluk|Ağır bir sınav.|the ordeal|A hard ordeal.|Une rude épreuve.
+preuve|Ce qui montre qu'une chose est vraie ?|kanıt|Kanıt yok.|the proof|There is no proof.|Il n'y a aucune preuve.
+veuve|Femme dont le mari est mort ?|dul kadın|O dul.|the widow|She is a widow.|Elle est veuve.
+pur|Sans mélange ?|saf|Saf altın.|pure|Pure gold.|De l'or pur.
+#MÉPRIS
+mépris|Sentiment que l'autre ne vaut rien ?|küçümseme|Küçümseyerek bakıyor.|contempt|He looks with contempt.|Il me regarde avec mépris.
+pris|Participe passé de « prendre » ?|alınmış|Koltuk dolu.|taken|The seat is taken.|La place est prise.
+mis|Participe passé de « mettre » ?|konmuş|Paltomu giydim.|put|I put my coat on.|J'ai mis mon manteau.
+pis|Plus mal, dans « tant … » ?|neyse, yazık|Ne yapalım, olsun.|too bad|Too bad.|Tant pis.
+#PROBITÉ
+probité|Honnêteté parfaite ?|dürüstlük|Dürüstlüğü herkesçe bilinir.|integrity|His integrity is well known.|Sa probité est connue.
+port|Où arrivent les bateaux ?|liman|Liman kapalı.|the harbour|The harbour is closed.|Le port est fermé.
+trop|Plus qu'il ne faut ?|fazla|Bu kadarı fazla.|too much|This is too much.|C'est trop.
+tri|L'action de classer et séparer ?|ayıklama|Ayıklama yapmak gerek.|sorting|We need to sort it out.|Il faut faire le tri.
+#CRUCIAL
+crucial|Décisif, d'une grande importance ?|hayati, çok önemli|Hayati bir soru.|crucial|A crucial question.|Une question cruciale.
+cri|Son aigu et fort ?|çığlık|Bir uyarı çığlığı.|the cry|A cry of alarm.|Un cri d'alarme.
+lac|Étendue d'eau entourée de terre ?|göl|Göl derin.|the lake|The lake is deep.|Le lac est profond.
+cuir|Peau d'animal travaillée ?|deri|Deri ceket.|leather|A leather jacket.|Une veste en cuir.
+#NOVICE
+novice|Qui débute dans une activité ?|acemi|Hâlâ acemi.|a novice|He is still a novice.|Il est encore novice.
+voie|Chemin ou direction ?|yol|Yol açık.|the way|The way is clear.|La voie est libre.
+vice|Grave défaut moral ?|kötü alışkanlık|Kumar kötü bir alışkanlıktır.|the vice|Gambling is a vice.|Le jeu est un vice.
+coin|Là où deux murs se touchent ?|köşe|Ücra bir köşe.|the corner|A remote corner.|Un coin perdu.

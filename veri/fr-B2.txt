@@ -1,0 +1,95 @@
+#ENJEU
+enjeu|Ce que l'on risque de gagner ou de perdre ?|söz konusu olan|Risk büyük.|the stake|The stake is high.|L'enjeu est important.
+jeu|Activité pour s'amuser ?|oyun|Oyun bitti.|the game|The game is over.|Le jeu est fini.
+jeune|Qui n'est pas âgé ?|genç|O çok genç.|young|He is very young.|Il est très jeune.
+nu|Sans vêtement ?|çıplak|Bebek çıplak.|naked|The baby is naked.|Le bébé est nu.
+#RAPPORT
+rapport|Document qui rend compte d'un travail ?|rapor|Rapor hazır.|the report|The report is ready.|Le rapport est prêt.
+apport|Ce que l'on ajoute à un projet ?|katkı|Katkısı büyük.|the contribution|His contribution is great.|Son apport est important.
+port|Où arrivent les bateaux ?|liman|Liman kapalı.|the harbour|The harbour is closed.|Le port est fermé.
+trop|Plus qu'il ne faut ?|fazla|Bu kadarı fazla.|too much|This is too much.|C'est trop.
+#MESURE
+mesure|Décision prise, ou dimension ?|önlem, ölçü|Önlem almak gerek.|the measure|We must take measures.|Il faut prendre des mesures.
+muse|Femme qui inspire un artiste ?|ilham perisi|O, şairin ilham perisiydi.|the muse|She was the poet's muse.|C'était la muse du poète.
+ruse|Une astuce pour tromper ?|hile|Bu bir hile.|the trick|It is a trick.|C'est une ruse.
+mur|Il sépare deux pièces ?|duvar|Duvar ince.|the wall|The wall is thin.|Le mur est mince.
+#SOUTIEN
+soutien|Aide apportée à quelqu'un ?|destek|Desteğin için teşekkürler.|the support|Thanks for your support.|Merci pour ton soutien.
+situe|Il place sur une carte : il… ?|konumlandırır|Olayı tarihte konumlandırıyor.|locates|He places the event in history.|Il situe l'événement dans l'histoire.
+oui|Le contraire de non ?|evet|Evet, tabii.|yes|Yes, of course.|Oui, bien sûr.
+note|Résultat d'un examen ?|not|Notum iyi.|the mark|I got a good mark.|J'ai une bonne note.
+#MOYENNE
+moyenne|La note entre les plus hautes et les plus basses ?|ortalama|Ortalamam yüksek.|the average|My average is high.|Ma moyenne est élevée.
+moyen|La façon de parvenir à un but ?|yol, araç|Bir yolu var.|the means|There is a way.|Il y a un moyen.
+non|Le contraire de oui ?|hayır|Hayır, teşekkürler.|no|No, thank you.|Non, merci.
+#CRAINTE
+crainte|Sentiment de peur ?|korku, endişe|Korkum boşunaydı.|the fear|My fear was groundless.|Ma crainte était inutile.
+certain|Dont on ne doute pas ?|kesin|Bu kesin.|certain|This is certain.|C'est certain.
+carnet|Petit cahier de poche ?|not defteri|Not defterim dolu.|the notebook|My notebook is full.|Mon carnet est plein.
+rente|Revenu régulier d'un capital ?|gelir|Kira geliriyle geçiniyor.|the private income|He lives on a private income.|Il vit de ses rentes.
+#ÉCHEC
+échec|Le contraire de la réussite ?|başarısızlık|Başarısızlık öğretir.|the failure|Failure teaches us.|L'échec nous apprend.
+ce|Devant un nom : « … livre » ?|bu|Bu kitap.|this|This book.|Ce livre.
+hé|Pour appeler quelqu'un ?|hey|Hey, sen!|hey|Hey, you!|Hé, toi !
+#MENACE
+menace|Annonce d'un danger ?|tehdit|Bu gerçek bir tehdit.|the threat|It is a real threat.|C'est une vraie menace.
+amen|Dernier mot d'une prière ?|amin|Amin.|amen|Amen.|Amen.
+came|Pièce d'un moteur, sur un arbre ?|kam|Kam mili bozuk.|the cam|The camshaft is broken.|L'arbre à cames est cassé.
+#RECHUTE
+rechute|Retour d'une maladie ?|nüksetme|Hastalık nüksetti.|the relapse|He had a relapse.|Il a fait une rechute.
+chute|Le fait de tomber ?|düşüş|Sert bir düşüş.|the fall|A hard fall.|Une chute brutale.
+cher|Qui coûte beaucoup ?|pahalı|Kiralar pahalı.|expensive|Rents are expensive.|Les loyers sont chers.
+truc|Mot familier pour une chose ?|şey|Bir şey buldum.|the thing|I found a thing.|J'ai trouvé un truc.
+#PRUDENT
+prudent|Qui fait attention au danger ?|tedbirli|Tedbirli ol.|careful|Be careful.|Sois prudent.
+tendu|Le contraire de détendu ?|gergin|Ortam gergin.|tense|The mood is tense.|L'ambiance est tendue.
+rude|Difficile à supporter ?|çetin|Kış çetin geçti.|harsh|It was a harsh winter.|L'hiver a été rude.
+pur|Sans mélange ?|saf|Hava saf.|pure|The air is pure.|L'air est pur.
+#SOUCIS
+souci|Ce qui préoccupe l'esprit ?|kaygı|Kaygım yok.|the worry|I have no worry.|Je n'ai aucun souci.
+suc|Jus contenu dans un fruit ou une plante ?|özsu|Bitkinin özsuyu.|the juice|The juice of the plant.|Le suc de la plante.
+sou|Petite pièce d'argent ?|kuruş|Beş kuruşum yok.|the penny|I have not a penny.|Je n'ai pas un sou.
+cou|Il porte la tête ?|boyun|Boynum tutuldu.|the neck|I have a stiff neck.|J'ai mal au cou.
+#MÉPRISE
+méprise|Erreur sur une personne ou une chose ?|yanlışlık|Bu bir yanlışlık.|the mistake|It is a mistake.|C'est une méprise.
+prime|Somme donnée en plus ?|ikramiye|İkramiye aldım.|the bonus|I got a bonus.|J'ai touché une prime.
+pire|Plus mauvais encore ?|daha kötü|Daha kötüsü de var.|worse|There is worse.|Il y a pire.
+rime|Même son à la fin de deux vers ?|uyak|Bu uyak güzel.|the rhyme|That is a nice rhyme.|C'est une belle rime.
+#RENOUER
+renouer|Reprendre une relation interrompue ?|yeniden bağ kurmak|Bağ kurmak istiyor.|to reconnect|He wants to reconnect.|Il veut renouer.
+nouer|Attacher avec un nœud ?|düğümlemek|İpi düğümle.|to tie|Tie the string.|Il faut nouer la ficelle.
+ruer|Pour un cheval : lancer les pattes arrière ?|çifte atmak|At çifte atıyor.|to kick|The horse kicks.|Le cheval se met à ruer.
+euro|La monnaie de la France ?|avro|Bir avro.|the euro|One euro.|Un euro.
+#DÉPENSE
+dépense|L'argent que l'on fait sortir ?|harcama|Harcamalar arttı.|the expense|Expenses have risen.|Les dépenses ont augmenté.
+pensée|Ce que l'on a dans l'esprit ?|düşünce|Derin bir düşünce.|the thought|A deep thought.|Une pensée profonde.
+dés|Petits cubes pour jouer ?|zarlar|Zarları at.|the dice|Roll the dice.|Lance les dés.
+#HORIZON
+horizon|La ligne où le ciel touche la terre ?|ufuk|Güneş ufukta.|the horizon|The sun is on the horizon.|Le soleil est à l'horizon.
+noir|La couleur de la nuit ?|siyah|Gece siyah.|black|The night is black.|La nuit est noire.
+rhin|Grand fleuve entre la France et l'Allemagne (le…) ?|Ren|Ren uzun bir nehir.|the Rhine|The Rhine is long.|Le Rhin est long.
+zoo|Où voit-on des animaux ?|hayvanat bahçesi|Hayvanat bahçesine gidiyoruz.|the zoo|We are going to the zoo.|Nous allons au zoo.
+#SURVIE
+survie|Le fait de rester en vie ?|hayatta kalma|Hayatta kalma mücadelesi.|survival|A fight for survival.|Une lutte pour la survie.
+ivre|Qui a trop bu ?|sarhoş|Adam sarhoş.|drunk|The man is drunk.|L'homme est ivre.
+rive|Le bord d'une rivière ?|kıyı|Karşı kıyı.|the bank|The other bank.|L'autre rive.
+suivre|Aller derrière quelqu'un ?|takip etmek|Beni takip et.|to follow|Follow me.|Il faut me suivre.
+#CONFLIT
+conflit|Une guerre ou une dispute grave ?|çatışma|Çatışma sona erdi.|the conflict|The conflict is over.|Le conflit est terminé.
+lion|Le roi des animaux ?|aslan|Aslan uyuyor.|the lion|The lion is asleep.|Le lion dort.
+coin|Là où deux murs se touchent ?|köşe|Sakin bir köşe.|the corner|A quiet corner.|Un coin tranquille.
+fil|Sert à coudre ?|iplik|İplik koptu.|the thread|The thread broke.|Le fil est cassé.
+#DANGER
+danger|Situation qui peut faire du mal ?|tehlike|Tehlike yok.|the danger|There is no danger.|Il n'y a pas de danger.
+grand|Le contraire de petit ?|büyük|Büyük bir adım.|big|A big step.|Un grand pas.
+rage|Une très grande colère ?|öfke|Öfkeden bağırdı.|the rage|He shouted with rage.|Il a crié de rage.
+gare|Où prend-on le train ?|gar|Gar kapalı.|the station|The station is closed.|La gare est fermée.
+#PARTAGE
+partage|Le fait de donner une part à chacun ?|paylaşım|Adil bir paylaşım.|the sharing|A fair sharing.|Un partage équitable.
+page|Une feuille d'un livre ?|sayfa|Son sayfa.|the page|The last page.|La dernière page.
+tape|Il frappe doucement : il… ?|vuruyor|Masaya vuruyor.|taps|He taps the table.|Il tape sur la table.
+rage|Une très grande colère ?|öfke|Öfkesi dindi.|the rage|His rage passed.|Sa rage est passée.
+#VALEUR
+valeur|Ce que vaut une chose ?|değer|Değeri arttı.|the value|Its value has risen.|Sa valeur a augmenté.
+lave|Elle sort du volcan ?|lav|Lav akıyor.|lava|Lava is flowing.|La lave coule.
+laver|Nettoyer avec de l'eau ?|yıkamak|Arabayı yıkamam lazım.|to wash|I must wash the car.|Je dois laver la voiture.

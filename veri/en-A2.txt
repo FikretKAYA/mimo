@@ -1,0 +1,98 @@
+#MARKET
+market|Where do you buy fresh food?|pazar|Pazara gidiyorum.|le marché|Je vais au marché.|I go to the market.
+meat|Beef and lamb are kinds of…?|et|Et yemiyorum.|la viande|Je ne mange pas de viande.|I do not eat meat.
+team|A group that plays together?|takım|Takım kazandı.|l'équipe|L'équipe a gagné.|The team won.
+mark|A spot left on something?|leke|Gömlekte leke var.|la marque|Il y a une marque sur la chemise.|There is a mark on the shirt.
+#STREET
+street|A road with houses in a town?|sokak|Sokak sessiz.|la rue|La rue est calme.|The street is quiet.
+tree|A tall plant with a trunk?|ağaç|Ağaç yaşlı.|l'arbre|L'arbre est vieux.|The tree is old.
+rest|A break when you are tired?|dinlenme|Dinlenmem lazım.|le repos|J'ai besoin de repos.|I need a rest.
+test|A small exam?|sınav|Yarın sınav var.|le contrôle|Il y a un contrôle demain.|There is a test tomorrow.
+#SCHOOL
+school|Where do children learn?|okul|Okula gidiyorum.|l'école|Je vais à l'école.|I go to school.
+cool|A little cold?|serin|Hava serin.|frais|Il fait frais.|The weather is cool.
+solo|Done by one person alone?|solo|Solo çalıyor.|en solo|Il joue en solo.|He is playing solo.
+#WINTER
+winter|The coldest season?|kış|Kış soğuk.|l'hiver|L'hiver est froid.|Winter is cold.
+wine|A drink made from grapes?|şarap|Şarap kırmızı.|le vin|Le vin est rouge.|The wine is red.
+twin|One of two born together?|ikiz|Benim ikizim var.|le jumeau|J'ai un jumeau.|I have a twin.
+rent|What you pay for a flat?|kira|Kira yüksek.|le loyer|Le loyer est élevé.|The rent is high.
+#SUMMER
+summer|The hottest season?|yaz|Yazın yüzeriz.|l'été|En été, on nage.|We swim in summer.
+sum|The result of adding?|toplam|Toplam on.|la somme|La somme est dix.|The sum is ten.
+sure|Having no doubt?|emin|Emin misin?|sûr|Tu es sûr ?|Are you sure?
+use|To make something work for you?|kullanmak|Telefonunu kullanabilir miyim?|utiliser|Puis-je utiliser ton téléphone ?|Can I use your phone?
+#FRIEND
+friend|A person you like and trust?|arkadaş|O benim arkadaşım.|l'ami|C'est mon ami.|He is my friend.
+fire|It is hot and it burns?|ateş|Ateş sıcak.|le feu|Le feu est chaud.|The fire is hot.
+find|To discover something lost?|bulmak|Anahtarımı bulamıyorum.|trouver|Je ne trouve pas ma clé.|I cannot find my key.
+ride|To sit on a bike and go?|binmek|Bisiklete binerim.|rouler|Je roule à vélo.|I ride a bike.
+#WINDOW
+window|What do you open to let air in?|pencere|Pencereyi aç.|la fenêtre|Ouvre la fenêtre.|Open the window.
+wind|Moving air outside?|rüzgâr|Rüzgâr güçlü.|le vent|Le vent est fort.|The wind is strong.
+down|The opposite of up?|aşağı|Aşağı gel.|en bas|Descends en bas.|Come down.
+own|Belonging to yourself?|kendi|Kendi odam var.|propre|J'ai ma propre chambre.|I have my own room.
+#DOCTOR
+doctor|Who do you see when you are ill?|doktor|Doktora gidiyorum.|le médecin|Je vais chez le médecin.|I am going to the doctor.
+door|How do you enter a room?|kapı|Kapıyı kapat.|la porte|Ferme la porte.|Close the door.
+root|The part of a plant under the ground?|kök|Kök derin.|la racine|La racine est profonde.|The root is deep.
+#TICKET
+ticket|What do you need to get on a train?|bilet|Bir bilet lütfen.|le billet|Un billet, s'il vous plaît.|One ticket, please.
+kite|A toy that flies on a string?|uçurtma|Uçurtma uçuyor.|le cerf-volant|Le cerf-volant vole.|The kite is flying.
+tie|A man wears it around the neck?|kravat|Kravatın güzel.|la cravate|Ta cravate est belle.|Your tie is nice.
+kit|A set of tools or items?|takım çantası|İlk yardım çantası.|la trousse|Une trousse de secours.|A first aid kit.
+#DINNER
+dinner|The meal you eat in the evening?|akşam yemeği|Akşam yemeği hazır.|le dîner|Le dîner est prêt.|Dinner is ready.
+nine|The number after eight?|dokuz|Saat dokuz.|neuf|Il est neuf heures.|It is nine o'clock.
+red|The colour of blood?|kırmızı|Çanta kırmızı.|rouge|Le sac est rouge.|The bag is red.
+dine|To eat dinner, formally?|yemek yemek|Dışarıda yemek yiyoruz.|dîner|Nous dînons dehors.|We dine out.
+#ORANGE
+orange|A round fruit full of juice?|portakal|Portakal sulu.|l'orange|L'orange est juteuse.|The orange is juicy.
+ear|What do you hear with?|kulak|Kulağım ağrıyor.|l'oreille|J'ai mal à l'oreille.|My ear hurts.
+near|Not far?|yakın|Ev yakın.|près|La maison est près d'ici.|The house is near.
+anger|The feeling of being angry?|öfke|Öfkesi geçti.|la colère|Sa colère est passée.|His anger has passed.
+#FLOWER
+flower|A rose is a kind of…?|çiçek|Çiçek güzel.|la fleur|La fleur est belle.|The flower is beautiful.
+wolf|A wild animal that howls?|kurt|Kurt uluyor.|le loup|Le loup hurle.|The wolf howls.
+owl|A bird that is awake at night?|baykuş|Baykuş uyumuyor.|le hibou|Le hibou ne dort pas.|The owl is awake.
+flow|What a river does?|akmak|Nehir akıyor.|couler|La rivière coule.|The river flows.
+#PARENT
+parent|A mother or a father?|ebeveyn|Veliler toplantıda.|le parent|Les parents sont en réunion.|The parents are at a meeting.
+pear|A sweet fruit, wide at the bottom?|armut|Armut tatlı.|la poire|La poire est sucrée.|The pear is sweet.
+tape|What you stick paper with?|bant|Bant bitti.|le ruban adhésif|Il n'y a plus de ruban adhésif.|The tape has run out.
+ant|A tiny hard-working insect?|karınca|Karınca küçük.|la fourmi|La fourmi est petite.|The ant is small.
+#SUNDAY
+sunday|The day after Saturday?|pazar günü|Pazar günü dinlenirim.|dimanche|Dimanche, je me repose.|I rest on Sunday.
+sun|It shines in the day?|güneş|Güneş parlıyor.|le soleil|Le soleil brille.|The sun is shining.
+day|Twenty-four hours?|gün|Güzel bir gün.|le jour|C'est un beau jour.|It is a lovely day.
+sand|What covers a beach?|kum|Kum sıcak.|le sable|Le sable est chaud.|The sand is hot.
+#BASKET
+basket|What do you carry fruit in?|sepet|Sepet dolu.|le panier|Le panier est plein.|The basket is full.
+seat|A place to sit?|koltuk|Koltuk boş.|le siège|Le siège est libre.|The seat is free.
+bake|To cook bread in an oven?|fırında pişirmek|Kek pişiriyorum.|cuire au four|Je fais cuire un gâteau.|I bake a cake.
+best|Better than all others?|en iyi|En iyi arkadaşım.|meilleur|Mon meilleur ami.|My best friend.
+#FOREST
+forest|A large area full of trees?|orman|Orman karanlık.|la forêt|La forêt est sombre.|The forest is dark.
+rose|A flower with thorns?|gül|Gül kırmızı.|la rose|La rose est rouge.|The rose is red.
+soft|Not hard?|yumuşak|Yatak yumuşak.|doux|Le lit est doux.|The bed is soft.
+store|A shop?|mağaza|Mağaza kapalı.|le magasin|Le magasin est fermé.|The store is closed.
+#PENCIL
+pencil|You write with it and can erase it?|kurşun kalem|Kalemim kırıldı.|le crayon|Mon crayon est cassé.|My pencil is broken.
+lip|The top or bottom edge of your mouth?|dudak|Dudağım kuru.|la lèvre|Ma lèvre est sèche.|My lip is dry.
+nice|Pleasant and kind?|hoş|Çok hoşsun.|gentil|Tu es très gentil.|You are very nice.
+pile|A stack of things?|yığın|Bir yığın kitap.|la pile|Une pile de livres.|A pile of books.
+#CASTLE
+castle|A big old building with towers?|şato|Şato eski.|le château|Le château est ancien.|The castle is old.
+sale|When prices are lower?|indirim|Mağazada indirim var.|les soldes|Il y a des soldes au magasin.|There is a sale at the shop.
+seat|A place to sit?|koltuk|Koltuk boş.|le siège|Le siège est libre.|The seat is free.
+last|The one at the end?|son|Son otobüs.|dernier|Le dernier bus.|The last bus.
+#MOTHER
+mother|Your female parent?|anne|Annem evde.|la mère|Ma mère est à la maison.|My mother is at home.
+home|The place where you live?|ev|Eve gidiyorum.|la maison|Je rentre à la maison.|I am going home.
+more|A bigger amount?|daha fazla|Biraz daha, lütfen.|plus|Encore plus, s'il te plaît.|More, please.
+other|Not this one, the…?|diğer|Diğer kapıyı kullan.|autre|Prends l'autre porte.|Use the other door.
+#HOUSE
+house|A building where a family lives?|ev|Evimiz küçük.|la maison|Notre maison est petite.|Our house is small.
+shoe|What you wear on your foot?|ayakkabı|Ayakkabım yeni.|la chaussure|Ma chaussure est neuve.|My shoe is new.
+hose|A long tube for watering the garden?|hortum|Hortum delik.|le tuyau d'arrosage|Le tuyau est percé.|The hose has a hole.
+use|To make something work for you?|kullanmak|Bunu kullanabilir miyim?|utiliser|Puis-je utiliser ceci ?|Can I use this?

@@ -1,0 +1,97 @@
+#MARCHE
+marche|Tu montes l'escalier : une… ?|basamak|Basamağa dikkat.|the step|Mind the step.|Attention à la marche.
+char|Véhicule de combat ?|tank|Tank ağır.|the tank|The tank is heavy.|Le char est lourd.
+arme|Un fusil en est une ?|silah|Silah tehlikelidir.|the weapon|A weapon is dangerous.|Une arme est dangereuse.
+cher|Le contraire de bon marché ?|pahalı|Bu çok pahalı.|expensive|This is very expensive.|C'est très cher.
+#SOLEIL
+soleil|Il brille le jour ?|güneş|Güneş parlıyor.|the sun|The sun is shining.|Le soleil brille.
+sel|Que mets-tu pour saler ?|tuz|Tuzu uzatır mısın?|the salt|Pass me the salt.|Passe-moi le sel.
+sol|Où marches-tu ?|zemin|Zemin ıslak.|the floor|The floor is wet.|Le sol est mouillé.
+loi|Le juge l'applique ?|yasa|Yasa açık.|the law|The law is clear.|La loi est claire.
+#VOITURE
+voiture|Elle a quatre roues ?|araba|Araba yeni.|the car|The car is new.|La voiture est neuve.
+route|Où roules-tu ?|yol|Yol kapalı.|the road|The road is closed.|La route est fermée.
+tour|La… Eiffel ?|kule|Kule çok yüksek.|the tower|The tower is very high.|La tour est très haute.
+vite|À grande vitesse ?|hızlı|Hızlı konuşuyorsun.|fast|You speak fast.|Tu parles vite.
+#CHEMIN
+chemin|Petite route de campagne ?|patika|Patika dar.|the path|The path is narrow.|Le chemin est étroit.
+mine|On y creuse pour le charbon ?|maden|Maden derin.|the mine|The mine is deep.|La mine est profonde.
+mie|L'intérieur du pain ?|ekmek içi|Ekmeğin içi yumuşak.|the crumb|The crumb is soft.|La mie est tendre.
+niche|La maison du chien ?|köpek kulübesi|Kulübe küçük.|the kennel|The kennel is small.|La niche est petite.
+#MONTRE
+montre|Elle donne l'heure au poignet ?|kol saati|Saatim durdu.|the watch|My watch has stopped.|Ma montre s'est arrêtée.
+mot|Une phrase en a plusieurs ?|kelime|Bu kelime zor.|the word|This word is hard.|Ce mot est difficile.
+nom|Comment tu t'appelles : c'est ton… ?|ad|Adın ne?|the name|What is your name?|Quel est ton nom ?
+mer|Grande étendue d'eau salée ?|deniz|Deniz sakin.|the sea|The sea is calm.|La mer est calme.
+#CAMION
+camion|Grand véhicule qui transporte des charges ?|kamyon|Kamyon ağır.|the truck|The truck is heavy.|Le camion est lourd.
+coin|Là où deux murs se touchent ?|köşe|Köşede bekle.|the corner|Wait in the corner.|Attends dans le coin.
+main|Elle a cinq doigts ?|el|Elini yıka.|the hand|Wash your hand.|Lave ta main.
+ami|Quelqu'un que tu aimes bien ?|arkadaş|O benim arkadaşım.|the friend|He is my friend.|C'est mon ami.
+#PAPIER
+papier|Sur quoi écris-tu ?|kâğıt|Bir kâğıt ver.|the paper|Give me a sheet of paper.|Donne-moi un papier.
+paire|Deux chaussures ensemble ?|çift|Bir çift ayakkabı.|the pair|A pair of shoes.|Une paire de chaussures.
+pari|On gagne ou on perd de l'argent avec ?|bahis|Bahsi kazandım.|the bet|I won the bet.|J'ai gagné le pari.
+pipe|On y met du tabac ?|pipo|Pipo eski.|the pipe|The pipe is old.|La pipe est vieille.
+#CHAISE
+chaise|Sur quoi t'assois-tu ?|sandalye|Sandalye boş.|the chair|The chair is free.|La chaise est libre.
+haie|Mur fait d'arbustes ?|çit|Çit yeşil.|the hedge|The hedge is green.|La haie est verte.
+case|Carré d'un échiquier ?|kare|Bu kare boş.|the square|This square is empty.|Cette case est vide.
+#BOUCHE
+bouche|Avec quoi manges-tu ?|ağız|Ağzını aç.|the mouth|Open your mouth.|Ouvre la bouche.
+bouc|Le mâle de la chèvre ?|teke|Tekenin sakalı var.|the billy goat|The goat has a beard.|Le bouc a une barbiche.
+chou|Légume rond à feuilles ?|lahana|Lahana yeşil.|the cabbage|The cabbage is green.|Le chou est vert.
+bec|La bouche de l'oiseau ?|gaga|Gaga sarı.|the beak|The beak is yellow.|Le bec est jaune.
+#POISSON
+poisson|Il vit dans l'eau ?|balık|Balık yüzüyor.|the fish|The fish is swimming.|Le poisson nage.
+poison|Substance qui peut tuer ?|zehir|Bu zehir.|the poison|This is poison.|C'est du poison.
+pois|Petite bille verte dans l'assiette ?|bezelye|Bezelye seviyorum.|the pea|I like peas.|J'aime les petits pois.
+os|Le squelette en est fait ?|kemik|Köpek kemik yiyor.|the bone|The dog eats a bone.|Le chien ronge un os.
+#SEMAINE
+semaine|Sept jours ?|hafta|Gelecek hafta geliyorum.|the week|I am coming next week.|Je viens la semaine prochaine.
+amie|Une personne que tu aimes bien, au féminin ?|kız arkadaş|O benim arkadaşım.|the friend|She is my friend.|C'est mon amie.
+mise|L'argent posé au jeu ?|ortaya konan para|Bahis parası küçük.|the stake|The stake is small.|La mise est petite.
+#CUISINE
+cuisine|Où prépare-t-on les repas ?|mutfak|Mutfak temiz.|the kitchen|The kitchen is clean.|La cuisine est propre.
+usine|Grand bâtiment où l'on fabrique ?|fabrika|Fabrika büyük.|the factory|The factory is big.|L'usine est grande.
+nuis|Verbe « nuire » : je… ?|zarar veriyorum|Sana zarar vermiyorum.|I harm|I do not harm you.|Je ne te nuis pas.
+sien|Le mien, le tien, le… ?|onunki|Bu onunki.|his, hers|This one is hers.|C'est le sien.
+#BUREAU
+bureau|Table pour travailler ?|yazı masası|Masam dağınık.|the desk|My desk is messy.|Mon bureau est en désordre.
+beau|Le contraire de laid ?|güzel|Hava güzel.|beautiful|The weather is nice.|Il fait beau.
+eau|Que bois-tu quand tu as soif ?|su|Su soğuk.|water|The water is cold.|L'eau est froide.
+rue|Entre les maisons en ville ?|sokak|Sokak sessiz.|the street|The street is quiet.|La rue est calme.
+#MAGASIN
+magasin|Où fait-on ses achats ?|dükkân|Dükkân açık.|the shop|The shop is open.|Le magasin est ouvert.
+sain|Bon pour la santé ?|sağlıklı|Sağlıklı besleniyorum.|healthy|I eat healthy food.|Je mange sain.
+gain|Ce que l'on gagne ?|kazanç|Kazanç küçük.|the gain|The gain is small.|Le gain est faible.
+ami|Quelqu'un que tu aimes bien ?|arkadaş|O benim arkadaşım.|the friend|He is my friend.|C'est mon ami.
+#ARGENT
+argent|Avec quoi paies-tu ?|para|Param yok.|money|I have no money.|Je n'ai pas d'argent.
+agent|Il travaille pour la police : un… ?|memur|Memur yardım ediyor.|the officer|The officer is helping.|L'agent nous aide.
+gant|Il protège la main du froid ?|eldiven|Eldivenim nerede?|the glove|Where is my glove?|Où est mon gant ?
+gare|Où prend-on le train ?|gar|Gar yakın.|the station|The station is near.|La gare est proche.
+#PLATEAU
+plateau|On y porte les verres ?|tepsi|Tepsi ağır.|the tray|The tray is heavy.|Le plateau est lourd.
+plat|Ce qu'on sert à table ?|yemek|Günün yemeği ne?|the dish|What is today's dish?|Quel est le plat du jour ?
+peau|Elle couvre tout le corps ?|cilt|Cildim kuru.|the skin|My skin is dry.|Ma peau est sèche.
+eau|Que bois-tu quand tu as soif ?|su|Su soğuk.|water|The water is cold.|L'eau est froide.
+#CAHIER
+cahier|On y écrit à l'école ?|defter|Defterim mavi.|the notebook|My notebook is blue.|Mon cahier est bleu.
+acier|Métal très dur ?|çelik|Çelik sert.|steel|Steel is hard.|L'acier est dur.
+chair|La viande du corps : la… ?|et|Tüylerim diken diken.|the flesh|I have goose bumps.|J'ai la chair de poule.
+air|Ce que tu respires ?|hava|Hava temiz.|the air|The air is clean.|L'air est pur.
+#FRAISE
+fraise|Petit fruit rouge à graines ?|çilek|Çilek tatlı.|the strawberry|The strawberry is sweet.|La fraise est sucrée.
+frais|Un peu froid ?|serin|Hava serin.|cool|It is cool.|Il fait frais.
+air|Ce que tu respires ?|hava|Hava temiz.|the air|The air is clean.|L'air est pur.
+#MANTEAU
+manteau|Vêtement chaud pour l'hiver ?|palto|Paltonu giy.|the coat|Put on your coat.|Mets ton manteau.
+menu|La liste des plats ?|menü|Menüyü verir misiniz?|the menu|May I have the menu?|Je voudrais le menu.
+tante|La sœur de ta mère ?|teyze|Teyzem geliyor.|the aunt|My aunt is coming.|Ma tante arrive.
+eau|Que bois-tu quand tu as soif ?|su|Su soğuk.|water|The water is cold.|L'eau est froide.
+#ARTICLE
+article|Texte dans un journal ?|makale|Makale uzun.|the article|The article is long.|L'article est long.
+carte|Elle montre les routes ?|harita|Haritaya bak.|the map|Look at the map.|Regarde la carte.
+clair|Le contraire de foncé ?|açık renk|Açık mavi.|light|Light blue.|Un bleu clair.
+lait|Boisson blanche de la vache ?|süt|Süt içiyorum.|milk|I drink milk.|Je bois du lait.
