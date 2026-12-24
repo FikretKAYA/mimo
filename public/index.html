@@ -5,7 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mimo ile kelime avı</title>
 <meta name="claude:search" content="Harf çarkından kelime bularak bulmaca çözülen dil öğrenme oyunu. Türkçe ipucuyla kelime bulunur; Mimo adlı kuş Fransızca ya da İngilizce karşılığını, örnek cümleyi ve harfleri seslendirir, efekt sesleri çalar.">
-<link rel="icon" href="data:,">
+<link rel="icon" href="simge-192.png">
+<link rel="apple-touch-icon" href="simge-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#14235c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* Tek dünya: Paris sokak tabelası mavisi emaye zemin, beyaz taşlar */
@@ -290,6 +295,9 @@ function fail(e){console.error(e);$("clue").textContent=T.fail}
 let pick;try{pick=JSON.parse(read("mimo-secim"))}catch(e){}
 const browser=(navigator.language||"tr").slice(0,2);
 load(...(pick||[UI[browser]?browser:"tr","fr","A1"])).catch(fail);
+// Telefonlar sesi ancak bir dokunuştan sonra açar.
+addEventListener("pointerdown",()=>{try{speechSynthesis.speak(new SpeechSynthesisUtterance(""))}catch(e){}},{once:true});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
 </html>
